@@ -1,0 +1,1543 @@
+# Tally Business Management Platform
+
+## Overview
+A comprehensive business management platform that combines advanced inventory management with event discovery, customer reviews, business operations, team communication, AI-powered analytics, advanced POS workflows with restaurant-inspired features, AR-powered measurement capabilities, enhanced user onboarding, and Unified Business Suite dashboard for advanced reporting, integrated accounting, inventory, and CRM management. The application provides secure authentication, offline support, multilingual capabilities with automated language detection, push notifications, calendar integration, employee management, real-time sales processing, customer loyalty programs, accounting software integration, customizable reporting, customer-facing portal functionality, Unified Business Suite data import/export system, unified data browser, seamless access to all storage and business data with real-time updates, Microsoft and Google enterprise integration, modular customizable dashboards, advanced workflow automation, enhanced user permissions with approval flows, industry-specific modules, floating navigation elements, built-in calculator and compass functionality, document scanning with OCR, fax-by-email workflow, e-signature support, temperature and climate monitoring with food safety compliance, enterprise-grade features from leading business software platforms, customer-facing kiosk mode, advanced mobile offline sync, built-in training center, floating chat bubble for staff communication, comprehensive feature customization capabilities, restaurant reservation management, and online ordering system.
+
+## Branding
+- Main title: "Tally👆🏽"
+- Primary subtitle: "Tally Up"
+- Secondary subtitle: "Business & Restaurant Managing Platform"
+- Official logo: "👆🏽" emoji used as the primary logo across all interfaces
+- All three branding elements (main title, primary subtitle, and secondary subtitle) should be prominently displayed in the interface header, login screen, and key onboarding or welcome areas
+- The "👆🏽" emoji logo must appear in app header, login screen, favicon, splash screens, and loading screens
+- The "Business & Restaurant Managing Platform" subtitle should be clearly visible and prominently positioned alongside the main title and primary subtitle in all key areas
+- Integrate provided asset files: tally-logo.png for additional branding elements, and feature-specific icons for navigation
+
+## Language & Accessibility
+- App content language: English
+- Automatic origin language detection upon first login or app download, setting it as the user's default language preference
+- Automatic language detection for all user-generated content (inventory labels, reviews, feedback, messages)
+- Real-time translation options within the app interface for user-generated content
+- Language preferences management in user profile settings with ability to update default language
+- High-contrast themes for enhanced accessibility
+- Voice input support using Web Speech API
+- Voice activation for key actions (searching, adding inventory, navigation)
+
+## Theme Configuration
+- **Robust and responsive light/dark mode toggle system with instant theme switching without requiring application reload**
+- **Dynamic root HTML and body background color updates on theme toggle to prevent any white flash or color inconsistencies**
+- **Comprehensive theme preference persistence using both local storage and backend synchronization via useSetThemePreference and useGetThemePreference hooks**
+- **Automatic theme application upon first application load based on saved user preference or intelligent default selection**
+- **Visual theme toggle button updates in Header and HomeScreen components reflecting current theme state with appropriate icons, labels, and tooltips**
+- **Smooth theme transition animations and effects when users switch between light and dark modes**
+- **Consistent theme application across all pages, modals, components, and UI elements throughout the entire application**
+- **Theme state management ensuring proper synchronization between frontend display and backend preference storage**
+- **Instant theme switching functionality without any loading delays or visual artifacts**
+- **Theme preference validation and error handling for robust theme management**
+- **Cross-device theme synchronization ensuring consistent theme experience across multiple devices and sessions**
+- **Theme accessibility compliance ensuring proper contrast ratios and readability in both light and dark modes**
+- **Theme-aware styling for all UI components including floating elements, navigation, enterprise features, and specialized components**
+- **Theme toggle visibility and functionality guarantee across all app sections including homepage, dashboard, and feature areas**
+- **Theme state persistence during navigation ensuring theme remains consistent across all user interactions**
+- **Advanced theme management with fallback mechanisms and error recovery for theme loading failures**
+- **Theme performance optimization ensuring fast theme switching and minimal impact on application performance**
+- **Theme customization options allowing users to fine-tune theme preferences and appearance settings**
+- **Theme integration with all existing features ensuring consistent visual experience across inventory, POS, analytics, CRM, and all enterprise modules**
+
+## Authentication and Navigation
+- Internet Identity integration for secure user login
+- **Direct access to main HomeScreen/Dashboard upon application launch without invite link or profile setup requirements**
+- **Streamlined authentication flow that bypasses invite validation and profile completion checks**
+- **Immediate access to all features for admin, user, and guest sessions without conditional redirects**
+- **Disabled invite link management system that previously blocked access to main application features**
+- **Seamless navigation to homepage regardless of user authentication status or profile completion state**
+- **Removed conditional checks that prevented direct access to main dashboard and core functionality**
+
+## Core Features
+
+### Floating Navigation Elements
+- Always-visible floating home button accessible from anywhere in the app for instant navigation to the home screen
+- Modern, prominent design with professional styling matching the app's Unified Business Suite visual theme
+- Button positioned as a standalone element for clear identification and easy access
+- Draggable functionality allowing users to reposition the button to their preferred location on screen
+- Alternative fixed positioning option in bottom corner for users who prefer static placement
+- Button design features the floating-home-icon-transparent.png icon with appropriate sizing and visual treatment
+- Seamless functionality across both desktop and mobile devices with touch-friendly sizing on mobile
+- Full accessibility support including keyboard navigation, screen reader compatibility, and proper ARIA labels
+- Smart positioning system that avoids overlap with other UI elements and adapts to different screen sizes
+- Button remains visible and accessible across all app sections
+- Consistent visual styling with Unified Business Suite design system including appropriate shadows, hover states, and professional appearance
+- Button state persistence remembering user's preferred position across sessions
+- Smooth animations for button movement, hover effects, and navigation transitions
+
+### Floating Chat Bubble for Staff Communication
+- Always-visible floating chat bubble for internal staff communication
+- Real-time messaging between team members with instant notifications
+- Channel-based communication for different topics and departments
+- Direct messaging capabilities between staff members
+- Message history and search functionality
+- Automatic language detection for messages with real-time translation options
+- Chat bubble positioned to avoid overlap with floating home button
+- Draggable functionality allowing users to reposition the chat bubble
+- Professional styling matching Unified Business Suite design system
+- Integration with employee management system for staff directory
+- Notification badges showing unread message counts
+- Chat bubble remains accessible across all app sections
+- Mobile-optimized interface with touch-friendly controls
+- Offline message queuing with sync when connectivity is restored
+
+### Built-in Calculator Widget
+- Floating calculator widget accessible from anywhere in the app as an overlay
+- Calculator widget appears on top of all other content for quick access without interrupting workflow
+- Movable and dismissible calculator widget that can be repositioned by the user
+- Professional calculator interface with standard arithmetic operations (addition, subtraction, multiplication, division)
+- Advanced calculator functions including percentage calculations, square root, and memory functions
+- Calculator history showing recent calculations with ability to reuse previous results
+- Copy and paste functionality for calculator results
+- Calculator accessible from main navigation as a dedicated section
+- Integration with inventory management for quick price and quantity calculations
+- Integration with POS system for transaction calculations and change computation
+- Calculator results can be directly inserted into form fields throughout the app
+- Keyboard shortcuts for quick calculator access and operation
+- Calculator widget works seamlessly on both desktop and mobile devices
+- Touch-friendly calculator buttons with appropriate sizing for mobile use
+- Calculator state persistence maintaining current calculation across app navigation
+- Professional styling matching the app's Unified Business Suite visual theme
+- Calculator widget can be minimized to a small floating button when not in use
+- Smooth animations for calculator expansion, movement, and dismissal
+- Accessibility support with proper keyboard navigation and screen reader compatibility
+
+### Built-in Compass Widget
+- Floating compass widget providing directional navigation and orientation
+- Real-time compass functionality using device magnetometer and GPS
+- Professional compass interface with clear directional indicators and degree measurements
+- Integration with delivery and field service operations for navigation assistance
+- Location-based services integration for business operations
+- Compass widget can be repositioned and minimized like other floating elements
+- Professional styling matching Unified Business Suite design system
+- Mobile-optimized interface with touch-friendly controls
+- Accessibility support with voice-guided directional information
+- Integration with mapping services for enhanced navigation capabilities
+
+### Document Scanning with OCR
+- Advanced document scanning capabilities using device camera
+- OCR (Optical Character Recognition) for extracting text from scanned documents
+- Support for multiple document types including receipts, invoices, contracts, and forms
+- Automatic document categorization and filing system
+- Integration with accounting system for automatic expense and invoice processing
+- Document storage and management with searchable text content
+- Multi-language OCR support with automatic language detection
+- Document quality enhancement and image processing for better OCR accuracy
+- Batch document scanning for processing multiple documents simultaneously
+- Integration with workflow automation for document-based business processes
+- Document sharing and collaboration features with team members
+- Professional document viewer with zoom, rotate, and annotation capabilities
+- Integration with e-signature workflow for document completion
+- Document export in multiple formats (PDF, JPEG, text)
+- Secure document storage with encryption and access controls
+
+### Fax-by-Email Workflow
+- Email-to-fax and fax-to-email conversion capabilities
+- Integration with email systems for seamless fax communication
+- Fax number management and contact directory
+- Automatic fax delivery confirmation and status tracking
+- Integration with document scanning for fax document preparation
+- Fax history and archive management with searchable content
+- Professional fax cover sheet templates and customization
+- Bulk fax sending capabilities for marketing and communication
+- Integration with CRM system for customer fax communication tracking
+- Fax scheduling for delayed delivery and optimal timing
+- International fax support with country code management
+- Fax quality optimization and format conversion
+- Integration with workflow automation for fax-based business processes
+- Secure fax transmission with encryption and delivery confirmation
+- Mobile fax capabilities with camera-based document capture
+
+### E-Signature Support
+- Digital signature capabilities for documents and contracts
+- Integration with document scanning workflow for signature completion
+- Multiple signature types including drawn, typed, and uploaded signatures
+- Document workflow management with signature routing and approval chains
+- Signature authentication and verification with audit trails
+- Integration with legal compliance requirements for electronic signatures
+- Template management for frequently signed document types
+- Bulk signature processing for multiple documents
+- Integration with CRM and customer portal for client signature collection
+- Mobile signature capture with touch-friendly interface
+- Signature field positioning and document preparation tools
+- Integration with accounting system for signed contract processing
+- Notification system for signature requests and completion status
+- Document version control with signature history tracking
+- Secure signature storage with encryption and access controls
+
+### Universal Feature Customization System
+- Comprehensive customization system allowing customers and businesses to enable, disable, or customize every major feature according to their preferences
+- Feature toggle interface accessible from main settings allowing users to enable/disable specific features including inventory, events, POS, analytics, CRM, dashboards, employee management, loyalty programs, accounting integration, reporting, customer portal, data browser, import/export system, Microsoft/Google integrations, modular dashboards, workflow automation, enhanced permissions, industry modules, floating elements, calculator widget, compass widget, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, training center, restaurant reservations, online ordering, and all enterprise features
+- Feature visibility controls allowing users to show/hide features from navigation and dashboard displays
+- Feature workflow customization allowing users to modify business processes and approval flows for each feature
+- Feature dashboard personalization allowing users to customize widget arrangements, data displays, and interface layouts
+- Feature navigation customization allowing users to reorganize menu structures and access patterns
+- Feature access controls allowing businesses to set user-specific permissions for each feature
+- Feature configuration templates for different business types and use cases
+- Feature customization wizard guiding users through setup and personalization options
+- Feature customization backup and restore allowing users to save and restore configuration settings
+- Feature customization sharing allowing businesses to share configurations across locations or teams
+- Feature customization analytics showing usage patterns and optimization recommendations
+- Feature customization accessible from unified dashboard and main settings
+- Feature customization works in both main app and Demo Market mode
+- When demo mode is active, customization system works with comprehensive fake business configurations
+- When demo mode is inactive, customization system manages real business feature configurations
+
+### Restaurant Reservation Management System
+- Comprehensive table reservation system with real-time availability tracking
+- Interactive reservation calendar with date and time slot management
+- Customer reservation booking interface with party size and special requests
+- Table management system with visual floor plan and seating capacity tracking
+- Reservation confirmation and notification system with email and SMS alerts
+- Walk-in management with waitlist functionality and estimated wait times
+- Reservation modification and cancellation handling with proper notifications
+- Host station interface for managing reservations and seating assignments
+- Reservation analytics and reporting with booking trends and capacity utilization
+- Integration with customer portal for online reservation booking
+- Integration with CRM system for customer reservation history tracking
+- Integration with POS system for seamless transition from reservation to ordering
+- Integration with employee management for host and server scheduling
+- Reservation preferences management including dietary restrictions and seating preferences
+- Multi-location reservation management for restaurant chains
+- When demo mode is active, displays comprehensive fake reservation data with full editing capabilities
+- When demo mode is inactive, processes real restaurant reservation data
+
+### Online Ordering System
+- Comprehensive online ordering platform with menu display and item selection
+- Digital menu management with item descriptions, pricing, and availability status
+- Shopping cart functionality with order customization and special instructions
+- Order scheduling with pickup and delivery time options
+- Payment processing integration with multiple payment methods
+- Order tracking system with real-time status updates for customers
+- Kitchen integration with order routing and preparation status tracking
+- Delivery management with driver assignment and route optimization
+- Order modification and cancellation handling with proper notifications
+- Customer account management with order history and favorite items
+- Promotional system with discount codes and special offers
+- Order analytics and reporting with sales trends and popular items
+- Integration with inventory management for real-time stock updates
+- Integration with POS system for unified order processing
+- Integration with customer portal for seamless online ordering experience
+- Integration with loyalty program for points earning and redemption
+- Multi-location ordering support for restaurant chains
+- Mobile-optimized ordering interface for smartphone and tablet users
+- When demo mode is active, displays comprehensive fake online ordering data with full editing capabilities
+- When demo mode is inactive, processes real online ordering data
+
+### Customer-Facing Kiosk Mode
+- Dedicated kiosk mode interface designed for public-facing customer interactions
+- Simplified, touch-friendly interface optimized for customer self-service
+- Customer order placement system with visual menu displays and easy product selection
+- Customer feedback submission interface with rating system and comment functionality
+- Customer loyalty program access allowing customers to check points balance and redeem rewards
+- Customer order tracking interface showing real-time order status and estimated completion times
+- Kiosk mode security features preventing access to administrative functions and sensitive data
+- Automatic session timeout and reset functionality for public kiosk usage
+- Customizable kiosk interface allowing businesses to brand and configure the customer experience
+- Integration with POS system for seamless order processing and payment handling
+- Customer registration and profile creation interface for new customers
+- Kiosk mode analytics tracking customer interactions and usage patterns
+- Multi-language support for kiosk interface with automatic language detection
+- Accessibility features for kiosk mode including voice guidance and high-contrast options
+- Kiosk mode works in both main app and Demo Market mode
+- When demo mode is active, kiosk displays comprehensive fake business data with full customer interaction capabilities
+- When demo mode is inactive, kiosk processes real business data with live customer interactions
+- Integration with customer portal for seamless account management
+- Kiosk interface customization tools for businesses to modify layout, branding, and available features
+
+### Advanced Mobile Offline Sync
+- Comprehensive offline functionality allowing users to work without internet connectivity
+- Offline data storage for all critical business operations including inventory, POS transactions, employee schedules, customer data, and order management
+- Intelligent sync engine that automatically synchronizes data when connectivity is restored
+- Conflict resolution system for handling data conflicts when multiple users edit the same records offline
+- Offline queue management for actions performed without connectivity with automatic processing when online
+- Offline indicator showing current connectivity status and pending sync operations
+- Priority-based sync system ensuring critical data is synchronized first when connectivity is restored
+- Offline analytics and reporting with local data processing and visualization
+- Offline POS functionality allowing sales transactions to continue without internet connection
+- Offline inventory management with local stock updates and automatic sync when online
+- Offline employee scheduling and time tracking with automatic synchronization
+- Offline customer data access and management with sync capabilities
+- Offline mode works across all devices including mobile phones, tablets, and desktop applications
+- Offline data encryption and security ensuring sensitive business data remains protected
+- Offline backup and recovery system preventing data loss during connectivity issues
+- Sync progress tracking and status reporting showing synchronization progress and completion
+- Offline mode integration with all enterprise features including financial management, CRM, project management, and workflow automation
+- Offline functionality available in both main app and Demo Market mode
+- When demo mode is active, offline sync works with fake business data maintaining full functionality
+- When demo mode is inactive, offline sync processes real business data with live synchronization
+- Advanced sync settings allowing users to configure sync frequency, data priorities, and conflict resolution preferences
+
+### Built-in Training Center
+- Comprehensive staff training system with interactive learning modules and progress tracking
+- Training course library covering all business operations including POS usage, inventory management, customer service, food safety, and compliance procedures
+- Interactive training guides with step-by-step instructions, visual demonstrations, and hands-on practice
+- Training quizzes and assessments with scoring and progress tracking for each employee
+- Training progress dashboard showing individual and team training completion status
+- Customizable training content allowing businesses to create industry-specific and company-specific training materials
+- Training certification system with digital certificates and renewal tracking
+- Training analytics and reporting showing training effectiveness and employee performance
+- Role-based training assignments with different training paths for different job functions
+- Training scheduling system allowing managers to assign and track mandatory training
+- Training reminder system with notifications for upcoming training deadlines and renewals
+- Interactive training simulations using Demo Market data for hands-on learning without affecting real business data
+- Training video integration with support for embedded training videos and multimedia content
+- Training collaboration features allowing team members to share knowledge and best practices
+- Training feedback system allowing employees to rate training content and provide suggestions
+- Training compliance tracking for regulatory requirements and industry standards
+- Mobile training access allowing employees to complete training on mobile devices
+- Training center integration with employee management system for automatic training assignment
+- Training center works in both main app and Demo Market mode
+- When demo mode is active, training center uses comprehensive fake business scenarios for realistic training experiences
+- When demo mode is inactive, training center processes real business training data and employee progress
+- Training customization tools allowing businesses to modify training content, assessments, and certification requirements
+
+### Temperature and Climate Monitoring System
+- Comprehensive temperature monitoring system for inventory items and business operations
+- Temperature data recording with manual entry and smart sensor integration capabilities
+- Real-time temperature display with current readings and historical data visualization
+- Temperature logging with timestamp tracking and automated data collection
+- Climate monitoring dashboard showing temperature trends, patterns, and analytics
+- Temperature alerts and notifications for out-of-range readings with customizable thresholds
+- Integration with inventory management for temperature-sensitive product tracking
+- Temperature data export and reporting for compliance and analysis purposes
+- Multi-location temperature monitoring with zone-based tracking capabilities
+- Temperature sensor data capture and integration with IoT devices
+- Historical temperature data analysis with trend identification and pattern recognition
+- Mobile temperature recording with camera-based thermometer reading capture
+- Temperature data validation and error handling with data quality assurance
+- Integration with food safety compliance workflows and regulatory requirements
+- Temperature monitoring works in both main app and Demo Market mode
+- When demo mode is active, displays comprehensive fake temperature data for demo businesses with full editing capabilities
+- When demo mode is inactive, processes real temperature monitoring data with live updates
+
+### Food Safety Compliance and Tracking
+- Comprehensive food safety tracking workflows integrated with temperature monitoring
+- Food safety compliance dashboard with regulatory requirement tracking and status monitoring
+- Automated food safety alerts for temperature violations, expiration dates, and compliance issues
+- Food safety compliance logs with detailed audit trails and regulatory documentation
+- Temperature-based food safety notifications with immediate alerts for critical violations
+- Food safety checklist management with daily, weekly, and monthly compliance tasks
+- Integration with inventory management for food product expiration tracking and rotation
+- Food safety training tracking and certification management for employees
+- Hazard Analysis and Critical Control Points (HACCP) workflow support
+- Food safety incident reporting and corrective action tracking
+- Compliance reporting for health department inspections and regulatory audits
+- Food safety analytics with trend analysis and risk assessment capabilities
+- Integration with employee management for food safety training assignments
+- Food safety documentation management with digital record keeping
+- Automated compliance reminders and task scheduling for food safety procedures
+- Food safety data export for regulatory reporting and compliance documentation
+- Integration with POS system for food safety compliance during service operations
+- Food safety compliance works in both main app and Demo Market mode
+- When demo mode is active, displays comprehensive fake food safety data and compliance records with full editing capabilities
+- When demo mode is inactive, processes real food safety compliance data with live monitoring
+
+### Enterprise Financial Management
+- Multi-entity accounting system with consolidated financial reporting across multiple business units and locations
+- Advanced general ledger with multi-dimensional chart of accounts supporting departments, projects, locations, and custom dimensions
+- Sophisticated revenue recognition capabilities with automated compliance for accounting standards
+- Advanced cash management with multi-bank account support, cash flow forecasting, and automated bank reconciliation
+- Comprehensive budgeting and planning with variance analysis, budget revisions, and multi-year planning capabilities
+- Advanced financial consolidation with inter-company eliminations and currency translation
+- Automated allocation processing for overhead costs, shared services, and departmental expenses
+- Advanced audit trail and compliance reporting with detailed transaction tracking and approval workflows
+- Multi-currency support with real-time exchange rate updates and currency gain/loss tracking
+- Advanced financial analytics with customizable KPIs, trend analysis, and predictive financial modeling
+- Project-based accounting with job costing, time tracking, and profitability analysis by project
+- Grant and fund accounting capabilities for non-profit organizations and government entities
+- Advanced procurement workflows with purchase requisitions, approvals, and vendor management
+- Sophisticated accounts payable and receivable management with automated aging reports and collection workflows
+- Financial close management with automated close checklists, period-end adjustments, and reporting automation
+- Integration with existing accounting software and unified dashboard for comprehensive financial oversight
+- When demo mode is active, financial management displays comprehensive fake multi-entity financial data with full editing capabilities
+- When demo mode is inactive, financial management processes real business financial data with live updates
+
+### Enterprise Inventory and Supply Chain Management
+- Comprehensive inventory management with multi-warehouse support, bin locations, and advanced tracking capabilities
+- Integrated purchasing module with vendor management, purchase orders, goods receipt processing, and automated reordering
+- Production planning and manufacturing capabilities with bill of materials (BOM), work orders, and capacity planning
+- Advanced inventory valuation methods including FIFO, LIFO, weighted average, and standard costing
+- Lot and serial number tracking with full traceability throughout the supply chain
+- Inventory forecasting with demand planning, seasonal adjustments, and safety stock optimization
+- Integrated quality management with inspection procedures, quality control checkpoints, and non-conformance tracking
+- Advanced warehouse management with pick lists, packing slips, and shipping integration
+- Supplier relationship management with vendor performance tracking, contract management, and procurement analytics
+- Integrated sales order processing with availability checking, allocation, and delivery scheduling
+- Advanced inventory analytics with turnover analysis, slow-moving stock identification, and profitability by item
+- Cycle counting and physical inventory management with variance analysis and adjustment workflows
+- Drop-shipping capabilities with direct vendor-to-customer fulfillment and automated invoicing
+- Kitting and assembly management for bundled products and manufacturing components
+- Advanced pricing management with customer-specific pricing, quantity breaks, and promotional pricing
+- Integration with existing inventory management and POS systems for real-time stock updates
+- Supply chain visibility with vendor performance dashboards and procurement analytics
+- Integration with temperature monitoring for temperature-sensitive inventory tracking
+- When demo mode is active, inventory and supply chain management displays comprehensive fake supply chain data with full editing capabilities
+- When demo mode is inactive, inventory and supply chain management processes real business supply chain data
+
+### Modular System and Workflow Customization
+- Enhanced modular architecture allowing users to activate and customize specific business modules based on their needs
+- Advanced drag-and-drop dashboard builder with extensive widget library and real-time customization capabilities
+- Comprehensive workflow automation with visual workflow designer and complex business rule engine
+- Modular app ecosystem with interconnected modules for sales, inventory, accounting, CRM, project management, and operations
+- Advanced customization capabilities with custom fields, forms, and business logic without coding
+- Integrated document management with automated document generation, templates, and approval workflows
+- Advanced reporting and analytics with customizable dashboards, KPI tracking, and business intelligence tools
+- Multi-company support with shared resources and consolidated reporting across business entities
+- Advanced user permission system with role-based access control and granular permission management
+- Integrated communication tools with internal messaging, activity tracking, and collaboration features
+- Advanced project management with task tracking, resource allocation, and project profitability analysis
+- Comprehensive customer portal with self-service capabilities and integrated communication tools
+- Advanced marketing automation with campaign management, lead nurturing, and customer segmentation
+- Integrated e-commerce capabilities with online store management and order processing
+- Advanced manufacturing module with production planning, quality control, and shop floor management
+- Integration with existing modular dashboard system and workflow automation for enhanced functionality
+- When demo mode is active, modular system displays comprehensive fake business modules with full editing capabilities
+- When demo mode is inactive, modular system processes real business module configurations and data
+
+### Cloud-Based Project Management and Industry Solutions
+- Comprehensive project management with project planning, resource allocation, and real-time project tracking
+- Advanced project accounting with job costing, time and expense tracking, and project profitability analysis
+- Mobile-first design with full functionality accessible from mobile devices and tablets
+- Industry-specific solutions for construction, manufacturing, retail, distribution, and professional services
+- Advanced project budgeting with budget revisions, change order management, and variance analysis
+- Resource management with capacity planning, skill-based resource allocation, and utilization tracking
+- Advanced project billing with progress billing, time and materials billing, and automated invoice generation
+- Project collaboration tools with document sharing, communication tracking, and stakeholder management
+- Advanced project analytics with performance dashboards, milestone tracking, and predictive project insights
+- Integration with financial management for seamless project-to-financial data flow
+- Advanced field service management with scheduling, dispatch, and mobile work order processing
+- Customer relationship management with project-based customer interactions and service history
+- Advanced inventory management with project-specific inventory allocation and consumption tracking
+- Multi-currency project support with currency conversion and international project management
+- Advanced approval workflows with project-specific approval chains and authorization limits
+- Integration with existing project management capabilities and unified dashboard for comprehensive project oversight
+- When demo mode is active, project management displays comprehensive fake project data with full editing capabilities
+- When demo mode is inactive, project management processes real business project data with live updates
+
+### Advanced CRM and Customer Engagement
+- Comprehensive customer relationship management with 360-degree customer view and interaction history
+- Advanced sales pipeline management with opportunity tracking, forecasting, and sales analytics
+- Lead management with automated lead scoring, nurturing campaigns, and conversion tracking
+- Advanced customer segmentation with behavioral analysis, demographic targeting, and predictive modeling
+- Marketing automation with campaign management, email marketing, and multi-channel customer engagement
+- Customer service management with case tracking, knowledge base, and service level agreement monitoring
+- Advanced sales analytics with performance dashboards, quota tracking, and sales team analytics
+- Territory management with geographic and account-based territory assignment and performance tracking
+- Advanced workflow automation with trigger-based actions, approval processes, and business rule automation
+- Customer engagement analytics with interaction tracking, engagement scoring, and customer journey mapping
+- Advanced reporting and dashboards with real-time sales metrics, customer analytics, and business intelligence
+- Integration with marketing tools for lead generation, campaign tracking, and customer acquisition analytics
+- Advanced contact and account management with hierarchical account structures and relationship mapping
+- Sales forecasting with predictive analytics, trend analysis, and revenue projection capabilities
+- Customer portal integration with self-service capabilities and customer engagement tracking
+- Advanced mobile CRM with full functionality accessible from mobile devices and offline capabilities
+- Integration with existing CRM system and customer portal for enhanced customer relationship management
+- When demo mode is active, advanced CRM displays comprehensive fake customer and sales data with full editing capabilities
+- When demo mode is inactive, advanced CRM processes real customer relationship data with live updates
+
+### Microsoft and Google Enterprise Integration
+- Deep Microsoft 365 integration with seamless connectivity to Outlook, Teams, SharePoint, and OneDrive
+- Microsoft Calendar integration with bi-directional sync for events, meetings, and employee schedules
+- Microsoft Contacts integration with automatic customer and employee contact synchronization
+- Microsoft Teams integration for team communication and collaboration within the app
+- SharePoint document management integration for business document storage and sharing
+- OneDrive integration for file storage and document synchronization across business operations
+- Microsoft Power BI integration for advanced analytics and reporting capabilities
+- Google Workspace integration with Gmail, Google Calendar, Google Drive, and Google Contacts connectivity
+- Google Calendar integration with real-time event synchronization and meeting scheduling
+- Google Contacts integration with automatic contact management and customer data sync
+- Google Drive integration for document storage, sharing, and collaboration
+- Gmail integration for customer communication and business email management
+- Google Sheets integration for data export and collaborative reporting
+- Google Meet integration for virtual meetings and customer consultations
+- Single sign-on (SSO) support for both Microsoft and Google accounts
+- Enterprise-grade security and compliance for all integrations
+- Real-time synchronization between Tally and Microsoft/Google services
+- Integration settings and configuration interface with connection status monitoring
+- Automated data mapping and transformation between Tally and external services
+- When demo mode is active, integrations display comprehensive fake business data with full editing capabilities
+- When demo mode is inactive, integrations process real business data with live synchronization
+
+### Modular Customizable Dashboards
+- Comprehensive modular dashboard system with flexible widget-based approach
+- Drag-and-drop dashboard builder allowing users to add, remove, and rearrange widgets freely
+- Extensive widget library including analytics charts, inventory summaries, sales metrics, CRM pipelines, employee schedules, financial KPIs, POS transactions, loyalty program stats, project management widgets, supply chain metrics, calculator widget, compass widget, document scanning status, fax workflow tracking, e-signature progress, temperature monitoring displays, food safety compliance status, kiosk mode analytics, training center progress, restaurant reservation metrics, online ordering analytics, and custom data displays
+- Widget customization with size adjustment, color themes, data source selection, and display preferences
+- Multiple dashboard layouts and templates for different business roles (manager, employee, administrator, analyst)
+- Dashboard sharing and collaboration features allowing teams to share customized dashboard configurations
+- Widget marketplace with pre-built widgets for specific business functions and industry needs
+- Real-time widget data updates with live refresh capabilities and automatic synchronization
+- Dashboard export and import functionality for sharing configurations across users and locations
+- Role-based widget access control with permissions for viewing and editing specific widgets
+- Custom widget creation tools for advanced users to build specialized data displays
+- Dashboard performance optimization with efficient data loading and caching
+- Mobile-responsive dashboard design with touch-friendly widget manipulation
+- Dashboard versioning and backup system for configuration management
+- Integration with all existing features through dedicated widgets for inventory, POS, employee management, loyalty programs, accounting, reporting, CRM, data browser, import/export system, floating elements, calculator, compass, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, training center, restaurant reservations, online ordering, and all new enterprise features
+- When demo mode is active, modular dashboards display comprehensive fake business data across all widgets with full editing capabilities
+- When demo mode is inactive, modular dashboards show real business data with live updates
+
+### Advanced Workflow Automation
+- Comprehensive workflow automation system with advanced business process automation
+- Visual workflow builder with drag-and-drop interface for creating complex business processes
+- Automated approval flows for inventory purchases, employee scheduling, expense approvals, customer refunds, financial transactions, document processing, fax delivery, e-signature routing, temperature monitoring alerts, food safety compliance violations, kiosk mode interactions, training center completions, restaurant reservations, and online ordering
+- Multi-step approval workflows with conditional routing based on amount thresholds, user roles, and business rules
+- Scheduled task automation for inventory reordering, report generation, employee schedule creation, customer communications, document processing, fax scheduling, signature reminders, temperature monitoring, food safety compliance checks, kiosk mode maintenance, training reminders, reservation confirmations, and order processing
+- Trigger-based automation for low stock alerts, sales milestones, employee performance reviews, customer loyalty rewards, document completion, fax delivery confirmation, signature completion, temperature violations, food safety compliance issues, kiosk mode alerts, training deadlines, reservation reminders, and order status updates
+- Workflow templates for common business processes including purchase-to-pay, order-to-cash, hire-to-retire, document approval, fax processing, signature collection, temperature monitoring, food safety compliance, kiosk operations, training management, reservation management, and order fulfillment
+- Advanced business rule engine with conditional logic, data validation, and exception handling
+- Workflow monitoring and analytics with process performance tracking and bottleneck identification
+- Automated notification system for workflow status updates, approvals, exceptions, document alerts, fax confirmations, signature requests, temperature alerts, food safety violations, kiosk issues, training notifications, reservation confirmations, and order updates
+- Integration with Microsoft and Google services for automated document creation, email notifications, and calendar scheduling
+- Workflow escalation rules for overdue approvals and exception handling
+- Parallel and sequential workflow processing with complex branching logic
+- Workflow version control and change management with audit trails
+- Custom workflow creation for industry-specific processes and unique business requirements
+- Workflow testing and simulation environment for process validation before deployment
+- Workflow dashboard with process monitoring, performance metrics, and management controls
+- Approval hierarchies with role-based routing and delegation capabilities
+- Workflow integration with all existing features including inventory, POS, employee management, loyalty programs, accounting, CRM, reporting systems, floating elements, calculator, compass, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, training center, restaurant reservations, online ordering, and all new enterprise features
+- When demo mode is active, workflow automation displays comprehensive fake business processes with full editing capabilities
+- When demo mode is inactive, workflow automation processes real business operations with live execution
+
+### Enhanced User Permissions and Approval Flows
+- Granular role-based access control system with detailed permission management for all features and data
+- Multi-level approval hierarchies with customizable approval chains for different business processes
+- Permission templates for common business roles including manager, employee, administrator, accountant, customer service representative, document processor, fax operator, signature coordinator, kiosk operator, training coordinator, reservation manager, and order manager
+- Field-level permissions allowing control over specific data elements within records
+- Time-based permissions with temporary access grants and automatic expiration
+- Approval workflow integration with automated routing based on user roles, data values, and business rules
+- Delegation capabilities allowing users to temporarily assign their approval authority to others
+- Approval history tracking with detailed audit trails and decision documentation
+- Emergency override capabilities for critical business situations with proper logging
+- Permission inheritance and group-based access control for efficient user management
+- Advanced approval conditions based on monetary thresholds, risk levels, and business impact
+- Approval notification system with email, SMS, and in-app notifications
+- Mobile approval capabilities allowing managers to approve requests from mobile devices
+- Bulk approval functionality for processing multiple requests simultaneously
+- Approval analytics and reporting with process performance metrics and bottleneck identification
+- Integration with Microsoft and Google services for approval notifications and document management
+- Custom approval workflows for industry-specific requirements and unique business processes
+- Permission testing and simulation environment for validating access controls before deployment
+- Role-based dashboard access with different views and capabilities for each user type
+- Permission integration with all existing features including inventory, POS, employee management, loyalty programs, accounting, CRM, reporting, data browser, import/export systems, floating elements, calculator, compass, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, training center, restaurant reservations, online ordering, and all new enterprise features
+- When demo mode is active, permission system displays comprehensive fake user roles and approval processes with full editing capabilities
+- When demo mode is inactive, permission system manages real user access and approval workflows
+
+### Industry-Specific Modules
+- Comprehensive industry module system allowing users to select and activate relevant business modules
+- Retail industry module with specialized inventory management, point-of-sale workflows, customer loyalty programs, and merchandising tools
+- Hospitality industry module with table management, reservation systems, menu management, and guest services workflows
+- Services industry module with appointment scheduling, service tracking, client management, and project-based billing
+- Restaurant industry module with kitchen management, order tracking, table service workflows, food safety compliance, temperature monitoring integration, kiosk mode for customer ordering, reservation management, and online ordering
+- Healthcare industry module with patient management, appointment scheduling, compliance tracking, and billing workflows
+- Manufacturing industry module with production planning, quality control, supply chain management, and equipment maintenance
+- Professional services module with time tracking, project management, client billing, and resource allocation
+- E-commerce industry module with online order management, shipping integration, digital marketing tools, and customer analytics
+- Construction industry module with project management, job costing, equipment tracking, and compliance management
+- Distribution industry module with warehouse management, logistics optimization, and supplier relationship management
+- Module activation interface allowing users to enable/disable specific industry modules based on their business type
+- Industry-specific dashboard templates and widgets tailored to each business vertical
+- Customized reporting templates for industry-specific metrics and compliance requirements
+- Industry-specific workflow automation templates for common business processes
+- Module-specific user roles and permissions aligned with industry best practices
+- Industry compliance features including regulatory reporting and audit trails
+- Module integration with Microsoft and Google services for industry-specific document management and communication
+- Cross-module data sharing and integration for businesses operating in multiple industries
+- Module marketplace for third-party industry-specific extensions and customizations
+- Industry module analytics with performance metrics and benchmarking against industry standards
+- Module configuration and customization tools for adapting to specific business requirements
+- Industry-specific training materials and onboarding content integrated into tutorial system and training center
+- Integration with floating elements, calculator, compass, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, restaurant reservations, online ordering, and training center features for relevant industries
+- When demo mode is active, industry modules display comprehensive fake business data specific to each industry with full editing capabilities
+- When demo mode is inactive, industry modules process real business data according to selected industry configuration
+
+### Unified Business Suite Data Import/Export System
+- Comprehensive data import/export system for inventory, sales, employee data, customer data, accounting data, CRM information, workflow configurations, dashboard settings, industry module data, project data, financial management data, calculator history, compass data, document scanning records, fax workflow data, e-signature tracking, temperature monitoring data, food safety compliance records, kiosk analytics, training data, restaurant reservation data, and online ordering data
+- Support for CSV and Excel file formats for both import and export operations
+- Advanced field mapping interface allowing users to map imported data fields to Tally's data model
+- Data validation and error checking during import process with detailed error reporting
+- Preview functionality showing how imported data will appear before final import
+- Batch import capabilities for large datasets with progress tracking
+- Export templates for different data types with pre-configured field mappings
+- Scheduled export functionality with automated delivery options
+- Data transformation options during import/export including data formatting and validation rules
+- Import history tracking with rollback capabilities for failed imports
+- Import wizard with step-by-step guidance and field mapping assistance
+- Support for complex data relationships during import (customers with orders, products with inventory levels, projects with tasks)
+- Data cleansing options during import process including duplicate detection and merging
+- Export customization with field selection, filtering, and formatting options
+- Integration with unified dashboard and data browser for seamless data management
+- Import/export functionality available in both main app and Demo Market mode
+- When demo mode is active, import/export works with fake business data with full editing capabilities
+- When demo mode is inactive, import/export processes real business data
+
+### Unified Business Suite Data Browser
+- Comprehensive data browser interface providing centralized access to all stored business data including workflow data, dashboard configurations, industry module information, project data, financial management data, calculator history, compass data, document scanning records, fax workflow data, e-signature tracking, temperature monitoring records, food safety compliance data, kiosk mode analytics, training center data, restaurant reservation data, and online ordering data
+- Data management interface with advanced search, filtering, and sorting capabilities
+- Unified view of all data types including inventory, sales, customers, employees, accounting, CRM, workflow configurations, dashboard settings, industry-specific data, project information, financial records, floating element preferences, calculator calculations, compass readings, document scans, fax records, e-signature status, temperature readings, food safety logs, kiosk interactions, training progress, restaurant reservations, and online orders
+- Advanced filtering system with multiple criteria, date ranges, and custom filter creation
+- Real-time search across all data types with instant results and highlighting
+- Data relationship visualization showing connections between different data entities
+- Bulk operations for editing, deleting, and managing multiple records simultaneously
+- Data export capabilities directly from browser interface with custom field selection
+- Data validation and integrity checking with error reporting and correction suggestions
+- Audit trail viewing showing data creation, modification, and access history
+- Role-based access control for data viewing and editing permissions
+- Data backup and restore functionality with point-in-time recovery options
+- Advanced data analytics and insights directly within the browser interface
+- Custom views and saved searches for frequently accessed data sets
+- Data comparison tools for analyzing changes and trends over time
+- Integration with import/export system for seamless data management workflows
+- Navigation with hierarchical data organization and breadcrumb navigation
+- Quick actions and shortcuts for common data operations directly from browser interface
+- Secure data access with encryption and user authentication for sensitive information
+- Data browser functionality available in both main app and Demo Market mode
+- When demo mode is active, data browser displays and manages fake business data with full editing capabilities
+- When demo mode is inactive, data browser shows and manages only real business data
+- Clear visual indicators showing whether viewing demo or real data
+- Seamless switching between demo and real data views based on global demo mode toggle
+
+### Unified Business Suite Dashboard
+- Comprehensive unified dashboard providing centralized access to all business operations and data including Microsoft/Google integrations, modular widgets, workflow automation, industry modules, floating elements, calculator widget, compass widget, document scanning status, fax workflow tracking, e-signature progress, temperature monitoring displays, food safety compliance status, kiosk mode analytics, training center progress, restaurant reservation metrics, online ordering analytics, and all new enterprise features
+- Dashboard layout with customizable widgets and panels for key business metrics
+- Real-time data visualization with interactive charts, graphs, and KPI displays
+- Unified view of accounting, inventory, CRM, sales, operational data, workflow status, industry-specific metrics, project data, financial management data, floating element usage, calculator usage, compass data, document processing status, fax workflow metrics, e-signature tracking, temperature monitoring, food safety compliance, kiosk interactions, training progress, restaurant reservations, and online ordering in a single interface
+- Dashboard customization allowing users to arrange, resize, and configure dashboard widgets
+- Role-based dashboard views with different layouts for managers, employees, and administrators
+- Quick action buttons and shortcuts for common business operations directly from the dashboard
+- Drill-down capabilities from dashboard widgets to detailed views and reports
+- Dashboard data refreshes in real-time with live updates from all connected systems
+- Integration with all existing features and new enterprise features through unified dashboard interface
+- Navigation structure with clear hierarchical organization of business functions
+- Dashboard accessible as primary landing page after login with seamless navigation to all features
+- Integration with data browser and import/export system for comprehensive data management
+- Advanced dashboard analytics with predictive insights and trend analysis
+- Dashboard performance optimization with caching and efficient data loading
+- When demo mode is active, unified dashboard displays comprehensive fake business data across all integrated systems with full editing capabilities
+- When demo mode is inactive, unified dashboard shows only real business data with live updates
+
+### Advanced Reporting System
+- Comprehensive reporting suite with report builder and templates including workflow analytics, dashboard usage metrics, industry-specific reports, project reports, financial management reports, floating element usage analytics, calculator usage analytics, compass data reports, document scanning reports, fax workflow analytics, e-signature tracking reports, temperature monitoring reports, food safety compliance reports, kiosk mode analytics, training center reports, restaurant reservation reports, and online ordering analytics
+- Advanced report customization with drag-and-drop interface for creating complex business reports
+- Pre-built report templates for financial statements, inventory reports, sales analytics, employee performance, customer analysis, operational metrics, workflow performance, industry benchmarks, project profitability, supply chain analytics, floating element usage, calculator usage, compass data, document processing, fax workflow, e-signature tracking, temperature trends, food safety compliance, kiosk interactions, training effectiveness, restaurant reservations, and online ordering
+- Real-time report generation with live data from all integrated systems including Microsoft/Google services
+- Scheduled report automation with customizable delivery options (email, dashboard widgets, export)
+- Interactive report viewing with filtering, sorting, and drill-down capabilities
+- Multi-format export options (PDF, Excel, CSV, XML) for all reports
+- Report sharing and collaboration features with team members and stakeholders
+- Custom report templates library with industry-specific templates and user-created reports
+- Advanced filtering and grouping options for complex data analysis
+- Report performance analytics and usage tracking
+- Integration with accounting software for financial reporting and compliance
+- Report dashboard with report management, scheduling, and organization
+- Integration with data browser for advanced data analysis and report creation
+- When demo mode is active, reporting system displays comprehensive fake business reports with full editing capabilities
+- When demo mode is inactive, reporting system generates reports from real business data
+
+### Enhanced Accounting Integration
+- Accounting interface with comprehensive financial management capabilities
+- Enhanced mock integration with popular accounting software (QuickBooks, Xero, FreshBooks, and other major platforms)
+- Advanced accounting dashboard with financial KPIs, cash flow analysis, and budget tracking
+- Comprehensive chart of accounts management with account hierarchy
+- Advanced financial reporting with profit & loss statements, balance sheets, and cash flow reports
+- Automated journal entry creation and management with proper audit trails
+- Tax management and compliance reporting with multi-jurisdiction support
+- Budget planning and variance analysis with budget management tools
+- Advanced reconciliation features for bank accounts and credit cards
+- Multi-currency support with real-time exchange rate updates
+- Financial analytics and forecasting with predictive modeling
+- Integration settings and configuration interface with connection status monitoring
+- Bi-directional data synchronization with external accounting systems
+- Automated data mapping and transformation between Tally and external accounting platforms
+- Financial data validation and error handling with detailed logging
+- Financial workflows for accounts payable, accounts receivable, and general ledger
+- Advanced financial controls and approval workflows
+- Integration with data browser and import/export system for comprehensive financial data management
+- When demo mode is active, accounting integration displays comprehensive fake financial data with full editing capabilities
+- When demo mode is inactive, accounting integration processes real business financial data
+
+### CRM Management System
+- Comprehensive customer relationship management system with interface
+- Customer profile management with detailed contact information, interaction history, and preferences
+- Lead management and tracking with sales pipeline visualization
+- Opportunity management with deal tracking, forecasting, and conversion analytics
+- Customer communication history with email, phone, and meeting logs
+- Customer segmentation and targeting with advanced filtering and grouping
+- Sales territory management and assignment with performance tracking
+- Customer service case management with ticket tracking and resolution workflows
+- Marketing campaign management with customer targeting and response tracking
+- Customer loyalty integration with purchase history and reward tracking
+- Advanced customer analytics with lifetime value, purchase patterns, and behavior analysis
+- CRM dashboard with sales metrics, pipeline analysis, and customer insights
+- Integration with POS system for automatic customer transaction recording
+- Integration with loyalty program for comprehensive customer engagement tracking
+- Contact management with hierarchical customer organization
+- Sales forecasting and quota management with performance analytics
+- Customer portal integration for self-service capabilities
+- CRM workflows and automation for lead nurturing and customer follow-up
+- Integration with data browser and import/export system for comprehensive customer data management
+- When demo mode is active, CRM system displays comprehensive fake customer data with full editing capabilities
+- When demo mode is inactive, CRM system manages real customer relationships and data
+
+### Enhanced Inventory Management
+- Inventory management interface with advanced warehouse and stock control
+- Multi-location inventory tracking with warehouse management capabilities
+- Advanced inventory analytics with turnover rates, stock level optimization, and demand forecasting
+- Inventory valuation methods (FIFO, LIFO, Average Cost) with cost accounting
+- Purchase order management with vendor tracking and automated reordering
+- Inventory receiving and put-away workflows with barcode scanning integration
+- Cycle counting and physical inventory management with variance tracking
+- Inventory transfer management between locations with approval workflows
+- Advanced inventory reporting with stock aging, movement analysis, and profitability metrics
+- Integration with accounting system for automatic inventory valuation and cost of goods sold
+- Vendor management with purchase history, performance tracking, and contract management
+- Inventory forecasting with seasonal adjustments and trend analysis
+- Inventory dashboard with key metrics and alerts
+- Integration with existing multi-item detection and AR measurement capabilities
+- Advanced inventory categorization and classification with custom attributes
+- Inventory optimization recommendations with AI-powered insights
+- Integration with POS system for real-time inventory updates and stock alerts
+- Integration with temperature monitoring for temperature-sensitive inventory tracking and alerts
+- Integration with food safety compliance for inventory expiration tracking and rotation management
+- Integration with data browser and import/export system for comprehensive inventory data management
+- When demo mode is active, inventory management displays comprehensive fake inventory data with full editing capabilities
+- When demo mode is inactive, inventory management processes real inventory data
+
+### Simple Onboarding Checklist
+- Interactive checklist for new users to explore all major features including dashboard, data browser, import/export system, Microsoft/Google integrations, modular dashboards, workflow automation, enhanced permissions, industry modules, floating elements, calculator widget, compass widget, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, training center, restaurant reservations, online ordering, and all new enterprise features
+- Checklist items include: complete profile setup, explore unified dashboard, add first inventory item, explore Demo Market, try POS system, view analytics dashboard, set up employee profile, create loyalty program, use AR measurement tool, explore CRM system, review accounting integration, create custom reports, try data browser, test import/export functionality, configure Microsoft/Google integrations, customize modular dashboard, create workflow automation, set up user permissions, select industry modules, test floating elements, use calculator widget, try compass widget, scan documents with OCR, set up fax workflow, configure e-signature, set up temperature monitoring, configure food safety compliance, explore project management, try financial management features, test supply chain management, try kiosk mode, explore training center, test restaurant reservations, try online ordering, submit feedback, and explore customer portal
+- Progress tracking with visual indicators showing completed and remaining tasks
+- Checklist accessible from main dashboard and user profile settings
+- Optional skip functionality for experienced users
+- Completion rewards or badges for finishing the onboarding checklist
+- Checklist integrates with Demo Market mode to guide users through demo data exploration
+- Persistent checklist state that remembers user progress across sessions
+
+### In-App Help and Tooltips System
+- Contextual help tooltips for complex workflows throughout the application including features, data browser, import/export system, Microsoft/Google integrations, modular dashboards, workflow automation, enhanced permissions, industry modules, floating elements, calculator widget, compass widget, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode operations, training center usage, restaurant reservations, online ordering, and all new enterprise features
+- Interactive help overlays for POS transactions, employee scheduling, loyalty program setup, AR measurement procedures, analytics interpretation, unified dashboard navigation, CRM workflows, accounting integration, data browser usage, import/export processes, integration setup, dashboard customization, workflow creation, permission management, industry module configuration, floating element customization, calculator usage, compass navigation, document scanning procedures, fax workflow setup, e-signature configuration, temperature monitoring setup, food safety compliance workflows, kiosk mode configuration, training center management, restaurant reservation management, online ordering setup, project management, financial management, and supply chain operations
+- Step-by-step guided tours for advanced features like multi-item detection, video scanning, accounting integrations, advanced reporting, CRM management, data browser navigation, import/export workflows, Microsoft/Google integration setup, modular dashboard creation, workflow automation design, permission configuration, industry module selection, floating element positioning, calculator functionality, compass usage, document scanning optimization, fax workflow configuration, e-signature setup, temperature monitoring configuration, food safety compliance setup, kiosk mode setup, training center configuration, restaurant reservation setup, online ordering configuration, project management workflows, financial management processes, and supply chain optimization
+- Help system accessible via floating help button or dedicated help menu
+- Searchable help documentation integrated within the app
+- Video tutorials and visual guides for complex processes
+- Help content available in Demo Market mode with demo-specific guidance
+- Tooltips and help content adapt based on user's current context and feature usage
+
+### Customizable Reporting Templates
+- Enhanced reporting templates with advanced customization capabilities including workflow analytics, dashboard usage metrics, integration performance, industry-specific reports, project reports, financial management reports, floating element usage analytics, calculator usage analytics, compass data reports, document scanning reports, fax workflow analytics, e-signature tracking reports, temperature monitoring reports, food safety compliance reports, kiosk mode analytics, training center reports, restaurant reservation reports, and online ordering analytics
+- Pre-built reporting templates for sales analytics, inventory reports, employee performance, customer loyalty metrics, financial summaries, CRM analytics, unified business dashboards, workflow performance, integration status, industry benchmarks, project profitability, supply chain analytics, financial management reports, floating element usage patterns, calculator usage patterns, compass data analysis, document processing metrics, fax workflow performance, e-signature completion rates, temperature trend analysis, food safety compliance status, kiosk interaction analytics, training effectiveness metrics, restaurant reservation analytics, and online ordering performance
+- Advanced template customization interface with drag-and-drop functionality and real-time preview
+- Custom report builder with complex data relationships and multi-source data integration
+- Scheduled report generation with automated email delivery and dashboard integration
+- Report template library with industry-specific templates and financial reports
+- Export options in multiple formats (PDF, Excel, CSV, XML) for all custom reports
+- Report sharing capabilities with team members and stakeholders
+- Template management system for saving, editing, and organizing custom reports
+- Integration with unified dashboard for report widget creation and display
+- Integration with data browser for advanced data analysis and report creation
+- Demo Market mode includes comprehensive sample reports with fake business data for template demonstration
+
+### Customer-Facing Portal
+- Enhanced customer portal with self-service capabilities
+- Dedicated customer portal accessible via web interface for order tracking, account management, and feedback submission
+- Customer registration and profile management system with CRM integration
+- Real-time order status tracking with delivery updates and estimated completion times
+- Customer feedback submission form with rating system and comment functionality
+- Order history viewing with detailed transaction information and invoice access
+- Loyalty program integration showing customer points balance and available rewards
+- Customer communication system for receiving updates and promotional offers
+- Self-service account management with billing information and payment methods
+- Customer support ticket submission and tracking system
+- Mobile-responsive customer portal design for accessibility across devices
+- Customer portal integration with main business app and CRM system for seamless data synchronization
+- Demo Market mode includes sample customer accounts and orders for portal demonstration
+
+### Global Demo Market Mode Toggle
+- Global toggle accessible from main navigation or settings that allows users to turn Demo Market mode on or off at any time
+- Toggle clearly indicates whether demo mode is currently active with visual indicators
+- Toggle state is persistent across sessions and saved to user preferences
+- When Demo Market mode is enabled, all app sections (inventory, events, POS, analytics, reviews, employees, loyalty, accounting integration, reporting templates, customer portal, unified dashboard, CRM system, data browser, import/export system, Microsoft/Google integrations, modular dashboards, workflow automation, enhanced permissions, industry modules, project management, financial management, supply chain management, floating elements, calculator widget, compass widget, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, training center, restaurant reservations, online ordering, etc.) are automatically populated with comprehensive editable demo data for fake businesses and products
+- Demo data must be instantly visible and accessible in every single app section when demo mode is active
+- Users can interact with and edit demo entries just like real data when demo mode is active - all CRUD operations (create, read, update, delete) must work on demo data
+- When Demo Market mode is disabled, all demo data is instantly hidden or cleared from every section, reverting the app to show only real user/business data
+- Seamless switching between demo and real data modes without data loss
+- Clear visual indicators throughout the app when demo mode is active
+- Demo mode toggle affects all features simultaneously for consistent experience including all new enterprise features
+- Demo Market tab remains always visible and functional regardless of toggle state
+
+### AR-Powered Object Measurement
+- Camera-based measurement tool inspired by measurement apps
+- Measure length, width, and height of objects using device camera
+- Real-time measurement display with visual guides and measurement lines
+- Support for multiple measurement units (inches, centimeters, feet, meters)
+- Measurement accuracy indicators and calibration options
+- Integration with inventory management for automatic dimension capture during product entry
+- Save measurements directly to product records with visual confirmation
+- Measurement history and editing capabilities
+- Works in both main app and Demo Market mode
+- Graceful degradation for legacy devices with fallback to manual dimension entry
+- Visual measurement guides and tutorials for optimal measurement techniques
+- Measurement validation and error handling for improved accuracy
+
+### Advanced POS Workflows with Restaurant Features
+- Real-time sales processing with instant transaction handling
+- Receipt generation with customizable templates and automatic printing/email options
+- Payment tracking supporting multiple payment methods (cash, card, digital payments)
+- Transaction history with detailed sales records and search capabilities
+- Refund and return processing with proper audit trails
+- Tax calculation and management with configurable tax rates
+- Discount and promotion application during checkout
+- Split payment functionality for complex transactions
+- Integration with inventory management for automatic stock updates
+- Integration with accounting software for automatic transaction sync
+- Integration with CRM system for customer transaction recording
+- Real-time synchronization between POS transactions and inventory levels
+- Fast order entry system with streamlined item selection and quick add functionality
+- Table management system with visual floor plan, table status tracking, and server assignment capabilities
+- Kitchen display integration with order routing, preparation status tracking, and completion notifications
+- Order modification and special instructions handling with kitchen communication
+- Server-specific order tracking and performance analytics
+- Table-side ordering capabilities with mobile device support
+- Order timing and kitchen workflow optimization
+- Menu management with item availability, pricing, and modifier options
+- Quick service and full-service restaurant workflow support
+- Integration with employee management for server scheduling and performance tracking
+- Integration with calculator widget for quick transaction calculations and change computation
+- Integration with temperature monitoring for food safety compliance during service operations
+- Integration with food safety compliance workflows for order processing and kitchen operations
+- Integration with kiosk mode for customer self-service ordering
+- Integration with restaurant reservations for seamless table-to-order workflow
+- Integration with online ordering for unified order management
+- When demo mode is active, POS displays and processes transactions for fake businesses and products with full editing capabilities including restaurant-style features
+- When demo mode is inactive, POS shows only real user business data
+
+### Employee Management System
+- Employee profile creation and management with personal details, roles, and permissions
+- Shift scheduling system with calendar view and drag-and-drop functionality
+- Time tracking with clock-in/clock-out functionality and automatic break tracking
+- Admin controls for adding, editing, and removing employee profiles
+- Schedule viewing and editing capabilities for managers and administrators
+- Employee performance tracking and basic reporting
+- Role-based access control for different employee levels
+- Shift swap and coverage request functionality
+- Employee availability management and scheduling conflicts detection
+- Integration with accounting software for payroll data export
+- Integration with food safety compliance for employee training tracking and certification management
+- Integration with training center for employee skill development and certification tracking
+- When demo mode is active, displays fake employee profiles and schedules for demo businesses with full editing capabilities
+- When demo mode is inactive, shows only real employee data
+
+### Real-time Sales Analytics Dashboard
+- Live sales updates with real-time transaction monitoring
+- Interactive trend graphs showing sales performance over time
+- Key business metrics including daily/weekly/monthly revenue, transaction counts, and average order values
+- Top-selling products and category performance analysis
+- Sales comparison tools for period-over-period analysis
+- Real-time inventory turnover and stock level alerts
+- Customer purchase behavior analytics
+- Revenue forecasting based on historical data and trends
+- Export capabilities for sales reports and analytics data
+- Integration with customizable reporting templates and unified dashboard
+- When demo mode is active, analytics display data from fake businesses and transactions with full editing capabilities
+- When demo mode is inactive, analytics show only real business performance data
+
+### Customer Loyalty Program System
+- Loyalty program creation and management for businesses
+- Customer reward point tracking and accumulation
+- Customizable reward tiers and benefits structure
+- Point redemption system with available rewards catalog
+- Customer profile integration showing loyalty status and points balance
+- Automated point earning rules based on purchase amounts and frequency
+- Special promotions and bonus point campaigns
+- Loyalty program analytics and customer engagement metrics
+- Integration with POS system for automatic point calculation during transactions
+- Integration with customer-facing portal and CRM system for customer access to loyalty information
+- Integration with kiosk mode for customer self-service loyalty management
+- When demo mode is active, displays fake customer loyalty data and programs with full editing capabilities
+- When demo mode is inactive, shows only real customer loyalty information
+
+### Advanced Inventory Management with Multi-Item Detection
+- Add new inventory items with name, description, and initial quantity
+- Edit existing inventory items (name, description, quantity)
+- Remove inventory items from the system
+- View a complete list of all inventory items
+- Track current quantities for each item
+- Mobile barcode scanning capabilities integrated into the inventory interface
+- AI-powered predictive restocking suggestions
+- Automated missing items detection and tracking
+- Predictive inventory management with AI analytics
+- Advanced multi-item detection camera feature allowing users to scan and analyze multiple products in a single photo
+- AI-powered image analysis for multiple product labels with OCR text extraction for each detected item
+- Automatic weight estimation from product images and label text for multiple items simultaneously
+- Automatic language detection of inventory data from images and text for each detected product with real-time translation options
+- Video support for inventory capture enabling continuous scanning and real-time AI analysis of multiple products as the camera moves
+- Real-time results display for each recognized item during video scanning
+- Clear UI for reviewing, editing, and confirming detected items from both photo and video capture
+- Image upload and capture functionality for multi-product analysis
+- Fallback handling when AI analysis fails with clear user feedback
+- Integrated AR measurement tool for capturing product dimensions during inventory entry
+- Automatic dimension storage with product records including length, width, and height
+- Measurement tool accessible directly from product entry and editing interfaces
+- Visual confirmation of captured measurements with editing capabilities
+- Integration with accounting software and unified dashboard for inventory cost tracking and valuation
+- Integration with temperature monitoring for temperature-sensitive inventory tracking and alerts
+- Integration with food safety compliance for inventory expiration tracking and rotation management
+- When demo mode is active, inventory management displays and allows full interaction with fake business products including sample measurements with complete editing capabilities
+- When demo mode is inactive, inventory management shows only real user inventory data
+
+### Event Discovery & Management
+- Browse public events with event details (name, description, date, location)
+- RSVP to events to confirm attendance
+- View user's RSVP history and upcoming events
+- Event organizers can create and manage their events
+- Calendar integration allowing users to sync events with external calendars (Google Calendar, Outlook, etc.)
+- Event reminders and notifications for upcoming events
+- When demo mode is active, event discovery shows fake events from demo businesses with full editing capabilities
+- When demo mode is inactive, event discovery displays only real events
+
+### Business Operations Dashboard
+- Comprehensive dashboard for business owners and managers enhanced with interface
+- Overview of key business metrics and operations through unified dashboard
+- Sales analytics dashboard with performance metrics integrated into unified view
+- Access to inventory, events, customer review management, POS system, employee management, loyalty programs, measurement tools, accounting integrations, reporting templates, CRM system, advanced reporting, data browser, import/export system, Microsoft/Google integrations, modular dashboards, workflow automation, enhanced permissions, industry modules, floating elements, calculator widget, compass widget, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, training center, restaurant reservations, online ordering, and all new enterprise features through unified dashboard
+- Advanced predictive analytics with interactive dashboards
+- Integration with customizable reporting templates for dashboard widgets
+- Navigation and organization of business functions
+- When demo mode is active, dashboard displays metrics and data from fake businesses with full editing capabilities
+- When demo mode is inactive, dashboard shows only real business operations data
+
+### Customer Review Management
+- Business owners and managers can view and manage customer reviews
+- Display reviews with ratings and feedback text
+- Respond to customer reviews
+- Review moderation capabilities
+- Automatic language detection for reviews with real-time translation options
+- Integration with customer-facing portal and CRM system for seamless review submission
+- When demo mode is active, review management displays fake reviews for demo businesses with full editing capabilities
+- When demo mode is inactive, review management shows only real customer reviews
+
+### Beta Feedback System
+- Dedicated feedback form for beta users
+- Detailed feedback submission with categories
+- Feedback management for administrators
+- Track and respond to user suggestions
+- Automatic language detection for feedback with real-time translation options
+
+### Floating Search Widget
+- Floating search widget accessible from anywhere in the app
+- Widget appears as an overlay on top of all other content for quick access
+- Movable and dismissible widget that can be repositioned by the user
+- Button styling with rounded corners, subtle shadows, and smooth color transitions
+- Categorized search across all app data (inventory, events, reviews, users, employees, transactions, reports, customer portal data, CRM data, accounting data, workflow data, dashboard configurations, integration settings, industry module data, project data, financial data, floating element preferences, calculator history, compass data, document scans, fax records, e-signature status, temperature monitoring data, food safety compliance records, kiosk analytics, training data, restaurant reservation data, online ordering data)
+- Search filters by category type
+- Real-time search results displayed within the floating widget
+- Search history and suggestions
+- Voice-activated search capabilities integrated into the floating widget
+- Widget works seamlessly on both desktop and mobile devices
+- Accessibility support with proper keyboard navigation and screen reader compatibility
+- Legacy device compatibility with graceful degradation for older browsers
+- Widget can be minimized to a small floating button when not in use
+- Smooth animations for widget expansion, movement, and dismissal
+- When demo mode is active, search results include fake businesses, products, events, and related data with full editing capabilities
+- When demo mode is inactive, search results show only real user data
+
+### Comprehensive Interactive Onboarding Tutorial System
+- Enhanced in-depth tutorial system accessible from both main app and Demo Market mode with comprehensive visual guidance
+- Multi-step tutorial covering all major features with detailed explanations and visual examples using provided asset images
+- Tutorial steps include comprehensive coverage of all features including inventory management, POS system, employee management, CRM system, analytics dashboard, accounting integration, data browser, import/export system, reporting system, customer portal, AR measurement tool, loyalty program, Microsoft/Google integration, modular dashboard customization, workflow automation, user permissions, industry modules, project management, financial management, supply chain management, floating elements, calculator widget, compass widget, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, training center, restaurant reservations, online ordering, and Demo Market exploration
+- Each tutorial step includes relevant asset images, mockups, and visual examples to demonstrate features
+- Interactive elements allowing users to practice features within the tutorial environment
+- Visual progress indicators showing tutorial completion status
+- Enhanced tutorial navigation with clearly visible "Next," "Back," and "Skip" buttons positioned prominently for easy access
+- Segmented step buttons allowing direct navigation to any tutorial segment with clear visual indicators showing current step and available steps
+- Tutorial navigation controls are accessible and work smoothly on all devices with improved visual clarity and touch-friendly sizing on mobile
+- Responsive navigation design ensuring proper button sizing and positioning across all device types and orientations
+- Skip tutorial option for experienced users with confirmation dialog
+- Tutorial restart functionality available from settings
+- Context-sensitive help integration throughout tutorial steps
+- Tutorial completion tracking with progress persistence across sessions
+- Visual rewards and badges for completing tutorial sections
+- Tutorial content adapts based on whether Demo Market mode is active or inactive
+- Integration with Demo Market data to provide hands-on learning experiences
+- Tutorial accessible from main navigation, onboarding checklist, and help system
+- Mobile-responsive tutorial design with touch-friendly navigation
+- Tutorial content includes feature-specific icons and visual elements for enhanced engagement
+- Step-by-step visual guides with screenshots, mockups, and interactive demonstrations
+- Tutorial system includes comprehensive coverage of features and all new enterprise features with appropriate visual examples
+- Fixed responsive tutorial layout ensuring the right side of each tutorial step is always fully legible across all screen sizes and devices
+- Proper contrast, spacing, and visual balance for tutorial content on both desktop and mobile devices
+- Optimized tutorial layout for all major devices and orientations with no overlapping or cut-off content
+- Enhanced tutorial readability in both Demo Market and main app modes with consistent visual presentation
+- Improved tutorial navigation elements with proper sizing and positioning for all screen sizes
+- Keyboard navigation support for tutorial controls with proper focus indicators and accessibility features
+- Screen reader compatibility for tutorial navigation with appropriate ARIA labels and semantic markup
+- Tutorial modal with guaranteed full content visibility and legibility on every step
+- Comprehensive responsive design testing for tutorial popup ensuring no content is cut off or hidden on any device or screen size
+- Proper scrolling and overflow handling for tutorial modal to guarantee complete readability and accessibility
+- Tutorial layout optimization ensuring all content remains fully visible and interactive across all devices and screen orientations
+- Enhanced modal sizing and positioning to accommodate all tutorial content without truncation or overlap
+- Improved tutorial content flow and layout to prevent any visibility issues on smaller screens or mobile devices
+- Robust responsive breakpoints for tutorial modal ensuring optimal display across all device categories
+- Tutorial modal accessibility enhancements ensuring full keyboard navigation and screen reader compatibility for all content
+- Comprehensive testing and validation of tutorial popup layout across multiple device types and screen resolutions
+
+### Team Communication
+- Real-time messaging between team members
+- Channel-based communication for different topics
+- Direct messaging capabilities
+- Message history and search
+- Automatic language detection for messages with real-time translation options
+
+### Data Management & Export
+- Comprehensive data import/export for inventory, sales, employee data, loyalty program information, measurement data, customer portal data, CRM data, accounting data, workflow configurations, dashboard settings, integration data, industry module information, floating element preferences, project data, financial management data, calculator history, compass data, document scanning records, fax workflow data, e-signature tracking, temperature monitoring data, food safety compliance records, kiosk analytics, training center data, restaurant reservation data, and online ordering data
+- Automated reporting with scheduled generation using customizable templates
+- Data export with email notifications
+- Multiple export formats support
+- Integration with accounting software for automated data synchronization
+- Data management with advanced import/export capabilities
+
+### Demo Market Mode
+- Sample data mode for demonstration purposes accessible as a main navigation tab
+- Multiple fake businesses with realistic sample inventory data, employee profiles, POS transactions, loyalty programs, product measurements, accounting data, custom reports, customer portal information, CRM data, unified dashboard metrics, workflow configurations, dashboard settings, integration data, industry module configurations, project data, financial management data, floating element preferences, calculator usage history, compass data, document scanning records, fax workflow data, e-signature tracking, temperature monitoring records, food safety compliance data, kiosk analytics, training center data, restaurant reservation data, and online ordering data
+- Each demo business includes complete inventory, events, reviews, employee schedules, sales data, customer loyalty information, sample product dimensions, accounting integrations, customer portal data, CRM profiles, unified dashboard analytics, workflow automation examples, modular dashboard configurations, Microsoft/Google integration samples, permission structures, industry-specific data, project portfolios, financial records, floating element configurations, calculator calculations, compass readings, document scans, fax records, e-signature status, temperature readings, food safety logs, kiosk interactions, training progress, restaurant reservations, and online orders
+- Expanded collection of diverse fake businesses including:
+  - "TechHub Electronics" - Electronics retailer with smartphones, laptops, accessories, and gadgets
+  - "Green Garden Center" - Plant nursery with indoor plants, outdoor plants, gardening tools, and fertilizers
+  - "Artisan Coffee Roasters" - Coffee shop with various coffee beans, brewing equipment, pastries, and merchandise
+  - "Urban Fashion Boutique" - Clothing store with trendy apparel, accessories, shoes, and seasonal collections
+  - "Fitness Pro Equipment" - Gym equipment supplier with weights, cardio machines, supplements, and workout gear
+  - "Gourmet Food Market" - Specialty food store with organic produce, imported goods, artisanal products, and cooking ingredients
+  - "BookWorm Literary Cafe" - Bookstore and cafe with books, magazines, coffee, and reading accessories
+  - "Pet Paradise Store" - Pet supply store with pet food, toys, accessories, and grooming products
+- Each fake business includes realistic product images and visual inventory representation
+- Safe testing environment without affecting real data
+- Users can explore all features across different business scenarios including POS workflows with restaurant-inspired features, employee management, loyalty programs, AR measurement tools, accounting integrations, reporting templates, customer portal functionality, unified dashboard, CRM system, advanced reporting, data browser, import/export system, Microsoft/Google integrations, modular dashboards, workflow automation, enhanced permissions, industry modules, floating elements, calculator widget, compass widget, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, training center, restaurant reservations, online ordering, and all new enterprise features
+- AI image analysis and measurement features available in demo mode with sample product images and dimensions
+- Multi-item detection and video scanning features available in demo mode with sample multi-product scenarios
+- Demo Market accessible as a main navigation tab with solid, non-transparent background and clear branding
+- Comprehensive interactive onboarding tutorial integrated within the Demo Market interface, providing contextual guidance using demo businesses and products with visual examples and asset integration
+- Tutorial easily accessible and visible when users enter the Demo Market tab
+- Global toggle feature to instantly turn demo data on or off across all app sections
+- When toggled on, automatically populate all app features with comprehensive fake businesses and their data, making them instantly visible and fully interactive throughout the entire application with complete editing capabilities
+- When toggled off, instantly clear demo businesses and products from all app features, returning them to show only real user/business data
+- Demo data integration ensures seamless experience where fake businesses appear as if they were real across all relevant app sections
+- Toggle is easily accessible and clearly labeled for demonstration purposes
+- Demo data toggle provides instant population and clearing of demo content across all app features with real-time synchronization
+- All app features dynamically switch between demo and real data based on toggle state with immediate effect
+- Language detection and translation features available in demo mode for sample content
+- Demo Market tab remains always visible and functional regardless of demo mode toggle state
+
+### Button Customization System
+- User-friendly interface for customizing button position, appearance, and functionality throughout the app including floating elements, calculator widget, and compass widget
+- Drag and drop functionality to reorder buttons within interfaces
+- Toggle button visibility on/off for individual buttons including all floating elements
+- Edit button actions including enable/disable functionality and changing assigned functions
+- Customization interface accessible from app settings or dedicated customization screen
+- Per-user customization settings that persist across sessions
+- Sensible default button configurations for new users
+- Reset-to-defaults option to restore original button layouts and functions
+- Real-time preview of customization changes
+- Support for customizing buttons across all major app sections (inventory, events, dashboard, reviews, search, POS, employee management, loyalty programs, measurement tools, accounting integrations, reporting templates, customer portal, unified dashboard, CRM system, data browser, import/export system, Microsoft/Google integrations, modular dashboards, workflow automation, enhanced permissions, industry modules, project management, financial management, supply chain management, floating elements, calculator widget, compass widget, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, training center, restaurant reservations, online ordering, etc.)
+- Floating element customization including position preferences, visibility settings, and drag/fixed positioning options
+
+### Push Notifications
+- Push notifications for important updates including new events, inventory alerts, team messages, POS transactions, employee schedule changes, loyalty program updates, accounting sync status, customer portal activities, CRM updates, unified dashboard alerts, data browser activities, import/export completion, workflow approvals, integration status, dashboard changes, industry module updates, project milestones, financial alerts, floating element usage reminders, calculator usage reminders, compass alerts, document scanning completion, fax delivery confirmation, e-signature completion, temperature monitoring alerts, food safety compliance notifications, kiosk mode alerts, training center notifications, restaurant reservation confirmations, and online ordering updates
+- Notification preferences and settings management
+- Compatibility with both modern and legacy devices
+- Real-time delivery of critical business updates
+
+### User Engagement Analytics
+- Simple analytics dashboard for user engagement accessible to admins and business owners
+- Metrics including active users, feature usage, and engagement trends
+- Visual charts and reports for user behavior analysis
+- Data-driven insights for business optimization
+
+### Calendar Integration
+- Sync events with external calendar services (Google Calendar, Outlook, etc.)
+- Automatic calendar event creation for RSVPs
+- Event reminders through integrated calendar systems
+- Two-way synchronization for event updates
+- Employee schedule integration with calendar systems
+
+### Offline Support
+- Key features available offline including POS transactions, inventory management, employee scheduling, and customer data access
+- Advanced mobile offline sync with intelligent synchronization when connectivity is restored
+- Offline data storage and conflict resolution for seamless operation without internet connectivity
+- Data synchronization when connection is restored
+- Offline indicator and status management
+
+### Light/Dark Mode Toggle
+- **Robust and responsive light/dark mode toggle system with instant theme switching without requiring application reload**
+- **Dynamic root HTML and body background color updates on theme toggle to prevent any white flash or color inconsistencies**
+- **Comprehensive theme preference persistence using both local storage and backend synchronization via useSetThemePreference and useGetThemePreference hooks**
+- **Automatic theme application upon first application load based on saved user preference or intelligent default selection**
+- **Visual theme toggle button updates in Header and HomeScreen components reflecting current theme state with appropriate icons, labels, and tooltips**
+- **Smooth theme transition animations and effects when users switch between light and dark modes**
+- **Consistent theme application across all pages, modals, components, and UI elements throughout the entire application**
+- **Theme state management ensuring proper synchronization between frontend display and backend preference storage**
+- **Instant theme switching functionality without any loading delays or visual artifacts**
+- **Theme preference validation and error handling for robust theme management**
+- **Cross-device theme synchronization ensuring consistent theme experience across multiple devices and sessions**
+- **Theme accessibility compliance ensuring proper contrast ratios and readability in both light and dark modes**
+- **Theme-aware styling for all UI components including floating elements, navigation, enterprise features, and specialized components**
+- **Theme toggle visibility and functionality guarantee across all app sections including homepage, dashboard, and feature areas**
+- **Theme state persistence during navigation ensuring theme remains consistent across all user interactions**
+- **Advanced theme management with fallback mechanisms and error recovery for theme loading failures**
+- **Theme performance optimization ensuring fast theme switching and minimal impact on application performance**
+- **Theme customization options allowing users to fine-tune theme preferences and appearance settings**
+- **Theme integration with all existing features ensuring consistent visual experience across inventory, POS, analytics, CRM, and all enterprise modules**
+
+## Data Storage
+The backend must store:
+- User profiles and authentication data
+- User origin language detected upon first login and current language preferences
+- Language detection results for all user-generated content (inventory labels, reviews, feedback, messages)
+- Translation cache for frequently translated content
+- Onboarding checklist progress and completion status for each user
+- Help system usage analytics and user assistance preferences
+- Enhanced tutorial progress tracking including individual step completion, time spent per step, tutorial restart history, and visual interaction analytics
+- Tutorial completion analytics including step-by-step engagement metrics, visual element interaction tracking, and tutorial effectiveness data
+- Tutorial customization preferences including preferred tutorial pace, visual example preferences, and tutorial interface settings
+- Tutorial asset usage analytics tracking which visual examples and mockups are most effective for user learning
+- Tutorial navigation preferences including preferred navigation style, step access patterns, and tutorial completion behavior
+- Tutorial modal layout preferences and responsive design settings for optimal user experience across devices
+- Floating home button preferences including position coordinates, drag/fixed mode selection, visibility settings, and customization options
+- Floating home button usage analytics including interaction frequency, position changes, and user engagement metrics
+- Button customization settings for floating home button including appearance preferences, behavior settings, and accessibility options
+- Floating chat bubble preferences including position coordinates, drag/fixed mode selection, visibility settings, and customization options
+- Floating chat bubble usage analytics including message frequency, communication patterns, and user engagement metrics
+- Chat bubble customization settings including appearance preferences, notification settings, and accessibility options
+- Team communication data including messages, channels, direct messages, and communication history
+- Calculator widget preferences including position coordinates, drag/fixed mode selection, visibility settings, and customization options
+- Calculator widget usage analytics including calculation frequency, function usage patterns, and user engagement metrics
+- Calculator history and saved calculations with timestamps and user context
+- Calculator customization settings including appearance preferences, function availability, and accessibility options
+- Compass widget preferences including position coordinates, drag/fixed mode selection, visibility settings, and customization options
+- Compass widget usage analytics including navigation frequency, directional queries, and user engagement metrics
+- Compass data including location information, directional readings, and navigation history
+- Compass customization settings including appearance preferences, functionality options, and accessibility options
+- Document scanning data including scanned documents, OCR results, and document categorization
+- Document scanning preferences including quality settings, OCR language preferences, and storage options
+- Document scanning analytics including scanning frequency, OCR accuracy metrics, and document processing statistics
+- Document management data including document storage, categorization, and access controls
+- Fax workflow data including fax transmission records, delivery confirmations, and fax history
+- Fax workflow preferences including fax number management, delivery settings, and notification preferences
+- Fax workflow analytics including transmission success rates, delivery times, and usage patterns
+- E-signature data including signature records, document routing, and approval workflows
+- E-signature preferences including signature templates, routing configurations, and notification settings
+- E-signature analytics including signature completion rates, workflow performance, and user engagement metrics
+- Temperature monitoring data including temperature readings, timestamps, location information, and sensor data
+- Temperature monitoring preferences including alert thresholds, notification settings, and monitoring intervals
+- Temperature monitoring analytics including trend data, pattern analysis, and compliance metrics
+- Temperature sensor configuration data including device settings, calibration information, and connection status
+- Temperature alert history and notification logs with user response tracking
+- Food safety compliance data including checklist completion, audit trails, and regulatory documentation
+- Food safety compliance preferences including notification settings, workflow configurations, and training schedules
+- Food safety incident reports including corrective actions, investigation details, and resolution tracking
+- Food safety training records including employee certifications, completion dates, and renewal schedules
+- Food safety analytics including compliance metrics, trend analysis, and risk assessment data
+- HACCP workflow data including hazard analysis, critical control points, and monitoring procedures
+- Kiosk mode configuration data including interface settings, branding customizations, and feature availability
+- Kiosk mode usage analytics including customer interaction patterns, session data, and engagement metrics
+- Kiosk mode customer data including registration information, order history, and feedback submissions
+- Kiosk mode security settings including session timeout configurations and access restrictions
+- Kiosk mode customization preferences including layout settings, language options, and accessibility features
+- Training center data including course content, learning modules, and training materials
+- Training center progress tracking including individual and team completion status, quiz scores, and certification records
+- Training center analytics including training effectiveness metrics, employee performance data, and learning outcome tracking
+- Training center customization settings including course configurations, assessment parameters, and certification requirements
+- Training center scheduling data including training assignments, deadlines, and reminder settings
+- Advanced mobile offline sync data including offline queue management, conflict resolution logs, and sync priority settings
+- Offline sync preferences including sync frequency settings, data priority configurations, and conflict resolution preferences
+- Offline data storage including locally cached business data, transaction queues, and sync status tracking
+- Offline sync analytics including sync performance metrics, conflict resolution statistics, and offline usage patterns
+- Feature customization settings including toggle states, visibility preferences, and workflow configurations
+- Feature customization analytics including usage patterns, optimization recommendations, and configuration effectiveness
+- Demo data editing history including modification tracking, session management, and reset logs
+- Demo data templates including custom scenario configurations and user-created demo setups
+- Restaurant reservation data including booking information, table assignments, customer preferences, and reservation history
+- Restaurant reservation preferences including notification settings, booking rules, and availability configurations
+- Restaurant reservation analytics including booking patterns, capacity utilization, and customer behavior analysis
+- Online ordering data including order information, menu configurations, customer preferences, and order history
+- Online ordering preferences including delivery settings, payment configurations, and menu availability
+- Online ordering analytics including order patterns, popular items, and customer ordering behavior
+- Microsoft and Google integration settings and connection status
+- Microsoft/Google service authentication tokens and refresh tokens
+- Calendar synchronization data and event mapping between services
+- Contact synchronization data and mapping between Tally and external services
+- Document synchronization settings and file mapping for SharePoint and Google Drive
+- Integration usage analytics and performance metrics
+- Modular dashboard configurations and widget arrangements for each user
+- Widget customization settings including size, position, data sources, and display preferences
+- Dashboard templates and shared dashboard configurations
+- Widget marketplace data and user-installed widgets
+- Dashboard usage analytics and performance metrics
+- Workflow automation configurations and process definitions
+- Workflow execution history and performance analytics
+- Approval flow configurations and routing rules
+- Workflow template library and user-created workflows
+- Automated task scheduling and execution logs
+- Enhanced user permission configurations with granular access controls
+- Role-based permission templates and inheritance rules
+- Approval hierarchy configurations and delegation settings
+- Permission audit logs and access tracking
+- Multi-step approval workflow configurations and status tracking
+- Industry module selections and activation status for each user
+- Industry-specific configuration settings and customizations
+- Industry module usage analytics and performance metrics
+- Industry compliance data and audit trails
+- Industry-specific workflow templates and automation rules
+- Data import/export history and configuration settings
+- Field mapping templates and user-defined import/export configurations
+- Data validation rules and error handling preferences
+- Import/export job status and progress tracking
+- Data browser preferences including saved searches, custom views, and filter configurations
+- Data access logs and audit trails for security and compliance
+- Data backup and restore configurations with point-in-time recovery settings
+- Enterprise financial management data including multi-entity accounting structures, advanced general ledger configurations, revenue recognition settings, cash management data, budgeting and planning information, financial consolidation rules, allocation processing configurations, audit trail data, multi-currency settings, financial analytics configurations, project-based accounting data, grant and fund accounting information, procurement workflow data, accounts payable and receivable configurations, and financial close management settings
+- Enterprise inventory and supply chain data including multi-warehouse configurations, bin location mappings, purchasing module data, vendor management information, production planning data, bill of materials (BOM) configurations, work order data, inventory valuation settings, lot and serial number tracking data, inventory forecasting models, quality management configurations, warehouse management data, supplier relationship data, sales order processing configurations, inventory analytics settings, cycle counting data, drop-shipping configurations, kitting and assembly data, and pricing management rules
+- Modular system data including module activation settings, workflow customization configurations, document management settings, project management data, multi-company configurations, communication tool data, marketing automation settings, e-commerce configurations, and manufacturing module data
+- Project management data including project planning information, resource allocation data, project accounting configurations, project budgeting data, resource management settings, project billing configurations, project collaboration data, project analytics information, field service management data, project-specific inventory data, multi-currency project settings, and project approval workflow configurations
+- Advanced CRM data including comprehensive customer profiles, sales pipeline configurations, lead management data, customer segmentation rules, marketing automation settings, customer service configurations, sales analytics data, territory management information, workflow automation rules, customer engagement analytics, advanced reporting configurations, marketing tool integrations, contact and account hierarchies, sales forecasting data, and mobile CRM settings
+- Inventory items with their properties (name, description, quantity, barcode data, dimensions)
+- Product dimensions captured through AR measurement tool (length, width, height, measurement units)
+- Measurement history and calibration data for each user
+- Product images uploaded by users for AI analysis
+- AI analysis results including extracted text, estimated weights, and detected languages
+- Multi-item detection results with individual product data for each detected item in photos and videos
+- Video scanning session data and real-time analysis results
+- Events with details (name, description, date, location, organizer)
+- RSVP records linking users to events
+- Customer reviews with ratings and text
+- Beta feedback submissions with categories and status
+- Search history and preferences
+- Sales data and analytics
+- Team communication messages and channels
+- Predictive analytics data and AI model results
+- Export schedules and notification preferences
+- Missing items tracking data
+- User language preferences and accessibility settings
+- Accounting software integration settings and connection status
+- Accounting data sync logs and transaction mappings
+- Custom reporting templates with user-defined layouts and configurations
+- Scheduled report generation settings and delivery preferences
+- Customer portal user accounts and authentication data
+- Customer order tracking information and status updates
+- Customer feedback submissions through portal interface
+- Customer loyalty program data accessible through portal
+- Comprehensive demo mode data with multiple fake businesses and their complete datasets including inventory, events, reviews, POS transactions, employee data, loyalty programs, sample product measurements, accounting data, custom reports, customer portal information, CRM data, unified dashboard metrics, data browser sample data, import/export sample configurations, Microsoft/Google integration samples, modular dashboard configurations, workflow automation examples, enhanced permission structures, industry module configurations, project data, financial management data, supply chain data, floating element preferences, calculator usage history, compass data, document scanning records, fax workflow data, e-signature tracking, temperature monitoring records, food safety compliance data, kiosk analytics, training center data, restaurant reservation data, and online ordering data
+- Expanded fake business data including TechHub Electronics, Green Garden Center, Artisan Coffee Roasters, Urban Fashion Boutique, Fitness Pro Equipment, Gourmet Food Market, BookWorm Literary Cafe, and Pet Paradise Store with their respective product catalogs, realistic product images, accounting integrations, customer portal data, CRM profiles, unified dashboard analytics, sample data browser entries, import/export templates, Microsoft/Google integration examples, modular dashboard samples, workflow automation configurations, permission structures, industry-specific data, project portfolios, financial records, supply chain configurations, floating element configurations, calculator calculations, compass readings, document scans, fax records, e-signature status, temperature readings, food safety logs, kiosk interactions, training progress, restaurant reservations, and online orders
+- Demo mode toggle state for each user (on/off preference) with persistent storage across sessions
+- Voice command preferences and settings
+- User button customization preferences including position, visibility, and functionality settings for each button across all app sections including all floating elements
+- Default button configuration templates
+- Button customization history and backup configurations
+- Push notification preferences and device tokens
+- User engagement analytics data including feature usage, session data, and interaction metrics
+- Calendar integration settings and external service connections
+- Notification delivery logs and status tracking
+- POS transaction records with detailed payment information, timestamps, and receipt data
+- Employee profiles with personal information, roles, permissions, and contact details
+- Employee shift schedules with start/end times, break periods, and assigned roles
+- Time tracking records with clock-in/clock-out timestamps and worked hours
+- Customer loyalty program data including point balances, reward tiers, and transaction history
+- Loyalty program configurations with reward structures, point earning rules, and available rewards
+- Real-time sales metrics and analytics data for dashboard displays
+- Payment method configurations and transaction processing settings
+- Tax rate settings and calculation rules for POS transactions
+- Discount and promotion rules with validity periods and usage tracking
+- Floating search widget position preferences and customization settings for each user
+- Unified dashboard configuration and widget preferences for each user
+- Dashboard customization settings including widget arrangement, sizing, and display preferences
+- CRM customer profiles with contact information, interaction history, and preferences
+- CRM lead and opportunity data with sales pipeline information and tracking
+- Customer communication logs including emails, phone calls, and meeting records
+- Sales territory assignments and performance tracking data
+- Customer service case management data with ticket tracking and resolution workflows
+- Marketing campaign data with customer targeting and response tracking
+- Advanced reporting template configurations with complex data relationships and customization settings
+- Financial data including chart of accounts, journal entries, and budget information
+- Multi-location inventory data with warehouse management and transfer records
+- Vendor management data with purchase history and contract information
+- Inventory valuation data with cost accounting methods and historical pricing
+- Restaurant POS-inspired feature data including table management configurations, floor plan layouts, and server assignments
+- Kitchen display system data including order routing rules, preparation status tracking, and completion notifications
+- Table status tracking data with availability, occupancy, and service information
+- Order modification history and special instructions data
+- Server performance analytics and order assignment tracking data
+- Menu management data with item availability, pricing, and modifier configurations
+- Restaurant workflow configurations for quick service and full-service operations
+- Order timing optimization data and kitchen workflow analytics
+- **Robust and responsive light/dark mode toggle system data including theme preference storage, theme state management, theme synchronization settings, and theme customization configurations**
+- **Dynamic root HTML and body background color management data for preventing white flash and color inconsistencies during theme switching**
+- **Comprehensive theme preference persistence data using both local storage and backend synchronization via useSetThemePreference and useGetThemePreference hooks**
+- **Automatic theme application data for first application load based on saved user preferences and intelligent default selection algorithms**
+- **Visual theme toggle button state data for Header and HomeScreen components including current theme reflection with appropriate icons, labels, and tooltips**
+- **Smooth theme transition animation data and configuration settings for seamless theme switching effects**
+- **Consistent theme application data across all pages, modals, components, and UI elements throughout the entire application**
+- **Theme state management data ensuring proper synchronization between frontend display and backend preference storage systems**
+- **Instant theme switching functionality data without loading delays or visual artifacts**
+- **Theme preference validation and error handling data for robust theme management and recovery**
+- **Cross-device theme synchronization data ensuring consistent theme experience across multiple devices and sessions**
+- **Theme accessibility compliance data ensuring proper contrast ratios and readability in both light and dark modes**
+- **Theme-aware styling configuration data for all UI components including floating elements, navigation, enterprise features, and specialized components**
+- **Theme toggle visibility and functionality guarantee data across all app sections including homepage, dashboard, and feature areas**
+- **Theme state persistence data during navigation ensuring theme remains consistent across all user interactions**
+- **Advanced theme management data with fallback mechanisms and error recovery for theme loading failures**
+- **Theme performance optimization data ensuring fast theme switching and minimal impact on application performance**
+- **Theme customization option data allowing users to fine-tune theme preferences and appearance settings**
+- **Theme integration data with all existing features ensuring consistent visual experience across inventory, POS, analytics, CRM, and all enterprise modules**
+
+## Backend Operations
+- User authentication and profile management
+- Origin language detection upon first login using browser/device language settings and user interaction patterns
+- Language detection for all user-generated content using AI-powered language detection services
+- Real-time translation processing for user-generated content
+- Translation cache management for improved performance
+- Language preference management and updates
+- Onboarding checklist progress tracking and completion management
+- Help system analytics and user assistance tracking
+- Enhanced tutorial progress management including step-by-step completion tracking, tutorial session management, and visual interaction analytics
+- Tutorial effectiveness analytics processing including user engagement metrics, completion rates, and learning outcome tracking
+- Tutorial customization settings management including user preferences for tutorial pace, visual examples, and interface options
+- Tutorial asset performance analytics tracking which visual examples and mockups are most effective for user learning and engagement
+- Tutorial restart and navigation management with progress preservation and session continuity
+- Tutorial navigation analytics tracking user interaction patterns with step navigation, segmented buttons, and tutorial completion flows
+- Tutorial modal layout optimization and responsive design management ensuring full content visibility across all devices
+- Floating home button preferences management including position storage, drag/fixed mode settings, and customization options
+- Floating home button position validation and conflict resolution to prevent UI overlap
+- Floating home button usage analytics processing including interaction tracking and engagement metrics
+- Button customization settings processing for floating home button including appearance and behavior modifications
+- Floating chat bubble preferences management including position storage, drag/fixed mode settings, and customization options
+- Floating chat bubble position validation and conflict resolution to prevent UI overlap with other floating elements
+- Floating chat bubble usage analytics processing including message frequency tracking and communication patterns
+- Team communication message processing including real-time messaging, channel management, and message history
+- Chat bubble customization settings processing including appearance and notification modifications
+- Calculator widget preferences management including position storage, drag/fixed mode settings, and customization options
+- Calculator widget position validation and conflict resolution to prevent UI overlap
+- Calculator widget usage analytics processing including calculation frequency tracking and function usage patterns
+- Calculator history management including calculation storage, retrieval, and user context tracking
+- Calculator customization settings processing including appearance and functionality modifications
+- Compass widget preferences management including position storage, drag/fixed mode settings, and customization options
+- Compass widget position validation and conflict resolution to prevent UI overlap
+- Compass widget usage analytics processing including navigation frequency tracking and directional query patterns
+- Compass data processing including location tracking, directional calculations, and navigation history
+- Compass customization settings processing including appearance and functionality modifications
+- Document scanning processing including OCR text extraction, document categorization, and quality enhancement
+- Document scanning preferences management including quality settings, OCR language configuration, and storage options
+- Document scanning analytics processing including scanning frequency analysis, OCR accuracy metrics, and document processing statistics
+- Document management operations including document storage, categorization, access control, and searchable content indexing
+- Fax workflow processing including fax transmission, delivery confirmation, and status tracking
+- Fax workflow preferences management including fax number configuration, delivery settings, and notification preferences
+- Fax workflow analytics processing including transmission success rate analysis, delivery time tracking, and usage pattern analysis
+- E-signature processing including signature capture, document routing, and approval workflow management
+- E-signature preferences management including signature template configuration, routing setup, and notification settings
+- E-signature analytics processing including signature completion rate analysis, workflow performance tracking, and user engagement metrics
+- Temperature monitoring data processing including temperature reading validation, storage, and analytics
+- Temperature monitoring preferences management including alert threshold configuration and notification settings
+- Temperature monitoring analytics processing including trend analysis, pattern recognition, and compliance metrics
+- Temperature sensor integration and data capture from IoT devices and smart sensors
+- Temperature alert processing and notification delivery for out-of-range readings
+- Food safety compliance data processing including checklist management, audit trail creation, and regulatory documentation
+- Food safety compliance preferences management including workflow configuration and training schedule management
+- Food safety incident processing including report creation, corrective action tracking, and resolution management
+- Food safety training management including employee certification tracking and renewal scheduling
+- Food safety analytics processing including compliance metrics, trend analysis, and risk assessment
+- HACCP workflow processing including hazard analysis, critical control point management, and monitoring procedures
+- Kiosk mode configuration management including interface settings, branding customizations, and feature availability
+- Kiosk mode session management including automatic timeout, reset functionality, and security controls
+- Kiosk mode analytics processing including customer interaction tracking, usage patterns, and engagement metrics
+- Kiosk mode customer data processing including registration, order management, and feedback collection
+- Kiosk mode security processing including access restriction enforcement and administrative function protection
+- Training center content management including course creation, learning module organization, and training material storage
+- Training center progress tracking including individual and team completion monitoring, quiz scoring, and certification management
+- Training center analytics processing including training effectiveness analysis, employee performance tracking, and learning outcome measurement
+- Training center scheduling management including training assignment, deadline tracking, and reminder processing
+- Training center customization processing including course configuration, assessment parameter management, and certification requirement handling
+- Advanced mobile offline sync processing including offline queue management, conflict resolution, and priority-based synchronization
+- Offline sync preferences management including sync frequency configuration, data priority settings, and conflict resolution preferences
+- Offline data storage management including local caching, transaction queuing, and sync status tracking
+- Offline sync analytics processing including sync performance monitoring, conflict resolution statistics, and offline usage analysis
+- Feature customization processing including toggle state management, visibility control, and workflow modification
+- Feature customization analytics including usage pattern analysis, optimization recommendations, and configuration effectiveness tracking
+- Demo data editing operations including modification tracking, session management, and reset functionality
+- Demo data template management including custom scenario creation and user-defined demo setup processing
+- Restaurant reservation processing including booking management, table assignment, and availability tracking
+- Restaurant reservation preferences management including notification settings, booking rules, and availability configurations
+- Restaurant reservation analytics processing including booking pattern analysis, capacity utilization tracking, and customer behavior analysis
+- Online ordering processing including order management, menu configuration, and customer preference tracking
+- Online ordering preferences management including delivery settings, payment configurations, and menu availability
+- Online ordering analytics processing including order pattern analysis, popular item tracking, and customer ordering behavior analysis
+- Microsoft and Google integration API connections and authentication management
+- OAuth token management and refresh for Microsoft and Google services
+- Calendar synchronization processing with bi-directional sync capabilities
+- Contact synchronization between Tally and Microsoft/Google services
+- Document synchronization with SharePoint and Google Drive
+- Email integration processing for Gmail and Outlook
+- Real-time data synchronization between Tally and Microsoft/Google services
+- Integration health monitoring and error handling
+- Service-specific data mapping and transformation
+- Modular dashboard configuration management and widget processing
+- Dashboard widget data aggregation and real-time updates
+- Widget marketplace management and installation processing
+- Dashboard template creation and sharing functionality
+- Dashboard performance optimization and caching
+- Widget customization settings processing and validation
+- Workflow automation engine with process execution and monitoring
+- Workflow builder processing with visual workflow creation and validation
+- Approval flow processing with multi-step routing and notifications
+- Automated task scheduling and execution management
+- Workflow template management and customization
+- Workflow performance analytics and bottleneck identification
+- Enhanced permission management with granular access control processing
+- Role-based permission template processing and inheritance management
+- Approval hierarchy processing with delegation and escalation
+- Permission audit trail creation and access logging
+- Multi-step approval workflow execution and status tracking
+- Industry module activation and configuration management
+- Industry-specific feature processing and customization
+- Industry module analytics and usage tracking
+- Industry compliance processing and audit trail management
+- Industry-specific workflow template processing and automation
+- Data import/export processing with CSV and Excel file handling
+- Field mapping and data transformation during import/export operations
+- Data validation and error checking with detailed reporting
+- Import/export job management with progress tracking and status updates
+- Data browser operations including search, filtering, and data retrieval
+- Advanced data querying with complex filtering and sorting capabilities
+- Data relationship analysis and visualization processing
+- Bulk data operations for editing, deleting, and managing multiple records
+- Data audit trail creation and management
+- Data backup and restore operations with point-in-time recovery
+- Data access control and permission management
+- Enterprise financial management processing including multi-entity accounting operations, advanced general ledger management, revenue recognition processing, cash management operations, budgeting and planning calculations, financial consolidation processing, allocation processing automation, audit trail management, multi-currency processing, financial analytics calculations, project-based accounting operations, grant and fund accounting processing, procurement workflow management, accounts payable and receivable processing, and financial close management automation
+- Enterprise inventory and supply chain processing including multi-warehouse inventory operations, bin location management, purchasing module processing, vendor management operations, production planning calculations, bill of materials (BOM) processing, work order management, inventory valuation calculations, lot and serial number tracking, inventory forecasting algorithms, quality management processing, warehouse management operations, supplier relationship management, sales order processing, inventory analytics calculations, cycle counting operations, drop-shipping processing, kitting and assembly management, and pricing management calculations
+- Modular system processing including module activation management, workflow customization processing, document management operations, project management calculations, multi-company processing, communication tool management, marketing automation processing, e-commerce operations, and manufacturing module processing
+- Project management processing including project planning operations, resource allocation calculations, project accounting processing, project budgeting operations, resource management calculations, project billing processing, project collaboration management, project analytics calculations, field service management operations, project-specific inventory processing, multi-currency project calculations, and project approval workflow processing
+- Advanced CRM processing including comprehensive customer profile management, sales pipeline calculations, lead management operations, customer segmentation processing, marketing automation operations, customer service processing, sales analytics calculations, territory management operations, workflow automation processing, customer engagement analytics, advanced reporting calculations, marketing tool integration processing, contact and account hierarchy management, sales forecasting calculations, and mobile CRM synchronization
+- Inventory CRUD operations with barcode processing
+- Product dimension storage and retrieval for AR measurements
+- Measurement data validation and processing
+- Measurement history tracking and analytics
+- Image upload and storage for product analysis
+- AI-powered OCR text extraction from product images
+- AI-powered weight estimation from images and text
+- Automatic language detection of inventory data
+- Advanced multi-item detection processing for analyzing multiple products in single photos
+- Video stream processing for continuous multi-product scanning and real-time AI analysis
+- Real-time analysis results delivery for video scanning sessions
+- Multi-item detection result storage and retrieval with individual product data
+- AI analysis result processing and storage
+- Event creation, retrieval, and management
+- RSVP processing and tracking
+- Review submission and management
+- Feedback collection and processing
+- Search operations across all data types including workflow data, dashboard configurations, integration settings, industry module data, project data, financial management data, floating element preferences, calculator history, compass data, document scanning records, fax workflow data, e-signature tracking, temperature monitoring data, food safety compliance records, kiosk analytics, training center data, restaurant reservation data, and online ordering data
+- User permission and role management
+- Sales analytics processing and reporting
+- AI-powered predictive analytics and recommendations
+- Automated report generation and scheduling
+- Data import/export processing including measurement data, floating element preferences, calculator data, compass data, document scanning records, fax workflow data, e-signature tracking, temperature monitoring data, food safety compliance records, project data, financial management data, kiosk analytics, training center data, restaurant reservation data, and online ordering data
+- Team communication message handling
+- Missing items detection algorithms
+- Language detection and localization services
+- Offline data synchronization with advanced mobile offline sync capabilities
+- Accounting software integration API connections and data synchronization
+- Accounting data mapping and transformation between systems
+- Mock accounting integration processing for demonstration purposes
+- Custom reporting template creation, storage, and management
+- Report template customization and user preference handling
+- Scheduled report generation with customizable templates
+- Customer portal user management and authentication
+- Customer order tracking data processing and status updates
+- Customer feedback processing through portal interface
+- Customer loyalty program integration with portal access
+- Comprehensive demo mode data management with multiple business scenarios including complete inventory, events, reviews, POS transactions, employee data, loyalty programs, sample measurements, accounting integrations, custom reports, customer portal data, CRM data, unified dashboard metrics, data browser sample data, import/export sample configurations, Microsoft/Google integration samples, modular dashboard configurations, workflow automation examples, enhanced permission structures, industry module configurations, project data, financial management data, supply chain data, floating element preferences, calculator usage history, compass data, document scanning records, fax workflow data, e-signature tracking, temperature monitoring records, food safety compliance data, kiosk analytics, training center data, restaurant reservation data, and online ordering data
+- Expanded demo business data management for TechHub Electronics, Green Garden Center, Artisan Coffee Roasters, Urban Fashion Boutique, Fitness Pro Equipment, Gourmet Food Market, BookWorm Literary Cafe, and Pet Paradise Store with their complete product catalogs, realistic product images, accounting data, customer portal information, CRM profiles, unified dashboard analytics, sample data browser entries, import/export templates, Microsoft/Google integration examples, modular dashboard samples, workflow automation configurations, permission structures, industry-specific data, project portfolios, financial records, supply chain configurations, floating element configurations, calculator calculations, compass readings, document scans, fax records, e-signature status, temperature readings, food safety logs, kiosk interactions, training progress, restaurant reservations, and online orders
+- Demo mode toggle state management with persistent storage and retrieval of user preferences across sessions
+- Instant demo data population and clearing operations with real-time switching capabilities across all app features including data browser, import/export system, Microsoft/Google integrations, modular dashboards, workflow automation, enhanced permissions, industry modules, floating elements, calculator widget, compass widget, document scanning, fax workflow, e-signature, temperature monitoring, food safety compliance, kiosk mode, training center, restaurant reservations, online ordering, and all new enterprise features
+- Dynamic data filtering based on demo mode state to serve appropriate data (demo or real) to all app features with immediate synchronization
+- Cross-feature demo data synchronization ensuring consistent demo experience across all features including new enterprise capabilities
+- Real-time demo mode state synchronization across all app sections with instant visibility updates
+- Demo data CRUD operations ensuring all demo entries are fully editable just like real data
+- Voice command processing and recognition
+- Button customization settings management including save, retrieve, and reset operations for all buttons including all floating elements
+- Button configuration validation and default template management
+- User customization preferences synchronization across devices
+- Push notification delivery and management
+- Device token registration and management for notifications
+- User engagement data collection and analytics processing
+- Calendar integration with external services (Google Calendar, Outlook, etc.)
+- Event synchronization with external calendar systems
+- Notification scheduling and delivery tracking
+- POS transaction processing with real-time inventory updates
+- Receipt generation and formatting for print and email delivery
+- Payment processing and tracking across multiple payment methods
+- Employee profile management with role-based access control
+- Shift scheduling operations with conflict detection and resolution
+- Time tracking data processing with automatic calculations
+- Employee performance analytics and reporting
+- Customer loyalty program management with point calculation and tracking
+- Loyalty reward processing and redemption handling
+- Real-time sales analytics data aggregation and dashboard updates
+- Tax calculation and compliance reporting
+- Discount and promotion rule processing and validation
+- Refund and return transaction handling with proper audit trails
+- Floating search widget preferences management including position and customization settings
+- Unified dashboard data aggregation and real-time updates from all integrated systems
+- Dashboard widget configuration and customization management
+- Dashboard performance optimization and caching for real-time data display
+- CRM customer profile management with contact information and interaction tracking
+- CRM lead and opportunity management with sales pipeline processing
+- Customer communication logging and history management
+- Sales territory management and performance analytics
+- Customer service case processing and resolution tracking
+- Marketing campaign management and response analytics
+- Advanced reporting system with complex data relationships and multi-source integration
+- Financial data processing including chart of accounts management and journal entry creation
+- Budget planning and variance analysis processing
+- Multi-currency support with real-time exchange rate processing
+- Financial analytics and forecasting with predictive modeling
+- Multi-location inventory management with warehouse operations
+- Inventory transfer processing and approval workflows
+- Vendor management with purchase history and contract tracking
+- Inventory valuation processing with multiple cost accounting methods
+- Purchase order management and automated reordering
+- Cycle counting and physical inventory processing with variance tracking
+- Restaurant POS-inspired feature processing including fast order entry, table management, and kitchen display integration
+- Table status management and floor plan configuration processing
+- Kitchen display system processing with order routing and preparation status tracking
+- Order modification processing with special instructions handling and kitchen communication
+- Server assignment and performance tracking analytics processing
+- Menu management processing with item availability, pricing, and modifier handling
+- Restaurant workflow optimization processing for quick service and full-service operations
+- Order timing analytics and kitchen workflow performance processing
+- **Robust and responsive light/dark mode toggle system processing including theme preference management, theme state synchronization, and theme customization operations**
+- **Dynamic root HTML and body background color update processing for preventing white flash and color inconsistencies during theme switching**
+- **Comprehensive theme preference persistence processing using both local storage and backend synchronization via useSetThemePreference and useGetThemePreference hooks**
+- **Automatic theme application processing for first application load based on saved user preferences and intelligent default selection algorithms**
+- **Visual theme toggle button state processing for Header and HomeScreen components including current theme reflection with appropriate icons, labels, and tooltips**
+- **Smooth theme transition animation processing and configuration management for seamless theme switching effects**
+- **Consistent theme application processing across all pages, modals, components, and UI elements throughout the entire application**
+- **Theme state management processing ensuring proper synchronization between frontend display and backend preference storage systems**
+- **Instant theme switching functionality processing without loading delays or visual artifacts**
+- **Theme preference validation and error handling processing for robust theme management and recovery**
+- **Cross-device theme synchronization processing ensuring consistent theme experience across multiple devices and sessions**
+- **Theme accessibility compliance processing ensuring proper contrast ratios and readability in both light and dark modes**
+- **Theme-aware styling configuration processing for all UI components including floating elements, navigation, enterprise features, and specialized components**
+- **Theme toggle visibility and functionality guarantee processing across all app sections including homepage, dashboard, and feature areas**
+- **Theme state persistence processing during navigation ensuring theme remains consistent across all user interactions**
+- **Advanced theme management processing with fallback mechanisms and error recovery for theme loading failures**
+- **Theme performance optimization processing ensuring fast theme switching and minimal impact on application performance**
+- **Theme customization option processing allowing users to fine-tune theme preferences and appearance settings**
+- **Theme integration processing with all existing features ensuring consistent visual experience across inventory, POS, analytics, CRM, and all enterprise modules**
+- Floating element position management and conflict resolution to ensure non-overlapping positioning
+- Smart positioning algorithms for all floating elements to prevent UI interference
+- Floating element state synchronization across all app sections and user sessions

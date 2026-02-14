@@ -1,0 +1,560 @@
+type http_request_result = 
+ record {
+   body: blob;
+   headers: vec http_header;
+   status: nat;
+ };
+type http_header = 
+ record {
+   name: text;
+   value: text;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type UserProfile = 
+ record {
+   accessibility: text;
+   language: text;
+   name: text;
+   "principal": principal;
+   role: text;
+ };
+type UserApprovalInfo = 
+ record {
+   "principal": principal;
+   status: ApprovalStatus;
+ };
+type TutorialProgress = 
+ record {
+   completed: bool;
+   step: nat;
+   user: principal;
+ };
+type TranslationCache = 
+ record {
+   contentId: nat;
+   contentType: text;
+   originalText: text;
+   sourceLanguage: text;
+   targetLanguage: text;
+   timestamp: Time;
+   translatedText: text;
+ };
+type TransformationOutput = 
+ record {
+   body: blob;
+   headers: vec http_header;
+   status: nat;
+ };
+type TransformationInput = 
+ record {
+   context: blob;
+   response: http_request_result;
+ };
+type TimeTracking = 
+ record {
+   clockIn: Time;
+   clockOut: opt Time;
+   employeeId: nat;
+   id: nat;
+   totalHours: nat;
+ };
+type Time = int;
+type TeamMessage = 
+ record {
+   channel: text;
+   content: text;
+   id: nat;
+   sender: principal;
+   timestamp: Time;
+ };
+type TaxRate = 
+ record {
+   description: text;
+   id: nat;
+   name: text;
+   rate: nat;
+ };
+type ShiftSchedule = 
+ record {
+   breakDuration: nat;
+   employeeId: nat;
+   endTime: Time;
+   id: nat;
+   role: text;
+   startTime: Time;
+ };
+type SearchHistory = 
+ record {
+   category: text;
+   searchQuery: text;
+   timestamp: Time;
+   user: principal;
+ };
+type SalesData = 
+ record {
+   id: nat;
+   itemId: nat;
+   price: nat;
+   quantity: nat;
+   timestamp: Time;
+ };
+type Review = 
+ record {
+   businessId: nat;
+   id: nat;
+   rating: nat;
+   "text": text;
+   timestamp: Time;
+   user: principal;
+ };
+type ReportingTemplate = 
+ record {
+   createdAt: Time;
+   fields: text;
+   id: nat;
+   layout: text;
+   name: text;
+   "type": text;
+   updatedAt: Time;
+   user: principal;
+ };
+type RSVP__1 = 
+ record {
+   attending: bool;
+   inviteCode: text;
+   name: text;
+   timestamp: Time;
+ };
+type RSVP = 
+ record {
+   attending: bool;
+   eventId: nat;
+   timestamp: Time;
+   user: principal;
+ };
+type PaymentConfig = 
+ record {
+   active: bool;
+   config: text;
+   id: nat;
+   method: text;
+ };
+type POSTransaction = 
+ record {
+   id: nat;
+   items: vec POSItem;
+   paymentMethod: text;
+   receipt: text;
+   status: text;
+   timestamp: Time;
+   totalAmount: nat;
+ };
+type POSItem = 
+ record {
+   itemId: nat;
+   price: nat;
+   quantity: nat;
+ };
+type Order = 
+ record {
+   createdAt: Time;
+   id: nat;
+   items: vec POSItem;
+   status: text;
+   updatedAt: Time;
+ };
+type OnboardingChecklist = 
+ record {
+   analyticsDashboard: bool;
+   arMeasurement: bool;
+   completed: bool;
+   customerPortal: bool;
+   demoMarket: bool;
+   employeeProfile: bool;
+   feedback: bool;
+   firstInventory: bool;
+   lastUpdated: Time;
+   loyaltyProgram: bool;
+   posSystem: bool;
+   profileSetup: bool;
+   user: principal;
+ };
+type Notification = 
+ record {
+   id: nat;
+   message: text;
+   read: bool;
+   timestamp: Time;
+   "type": text;
+   user: principal;
+ };
+type MultiItemDetectionResult = 
+ record {
+   errorMessage: opt text;
+   items: vec DetectedItem;
+   success: bool;
+   timestamp: Time;
+ };
+type MissingItem = 
+ record {
+   detected: Time;
+   id: nat;
+   name: text;
+   status: text;
+ };
+type LoyaltyProgram = 
+ record {
+   active: bool;
+   description: text;
+   id: nat;
+   name: text;
+   pointRules: text;
+   rewardTiers: text;
+ };
+type LanguageDetectionResult = 
+ record {
+   confidence: nat;
+   contentId: nat;
+   contentType: text;
+   detectedLanguage: text;
+   timestamp: Time;
+ };
+type InviteCode = 
+ record {
+   code: text;
+   created: Time;
+   used: bool;
+ };
+type InventoryItem = 
+ record {
+   aiAnalysis: opt AIAnalysisResult;
+   barcode: opt text;
+   description: text;
+   dimensions: opt Dimensions;
+   id: nat;
+   imagePath: opt text;
+   multiItemDetection: opt MultiItemDetectionResult;
+   name: text;
+   quantity: nat;
+ };
+type HelpTooltip = 
+ record {
+   content: text;
+   context: text;
+   createdAt: Time;
+   id: text;
+ };
+type FloatingHomeButtonConfig = 
+ record {
+   lastUpdated: Time;
+   mode: text;
+   position: text;
+   visible: bool;
+ };
+type FileReference = 
+ record {
+   hash: text;
+   path: text;
+ };
+type Feedback = 
+ record {
+   category: text;
+   id: nat;
+   status: text;
+   "text": text;
+   timestamp: Time;
+   user: principal;
+ };
+type ExportSchedule = 
+ record {
+   format: text;
+   frequency: text;
+   id: nat;
+   lastRun: Time;
+   user: principal;
+ };
+type Event = 
+ record {
+   date: Time;
+   description: text;
+   id: nat;
+   location: text;
+   name: text;
+   organizer: principal;
+ };
+type EmployeeProfile = 
+ record {
+   contact: text;
+   id: nat;
+   name: text;
+   permissions: text;
+   role: text;
+ };
+type DiscountRule = 
+ record {
+   description: text;
+   discountType: text;
+   id: nat;
+   name: text;
+   usageLimit: nat;
+   validFrom: Time;
+   validTo: Time;
+   value: nat;
+ };
+type Dimensions = 
+ record {
+   capturedAt: Time;
+   height: nat;
+   length: nat;
+   unit: text;
+   width: nat;
+ };
+type DetectedItem = 
+ record {
+   boundingBox: opt BoundingBox;
+   language: text;
+   name: text;
+   "text": text;
+   weight: opt nat;
+ };
+type DemoBusiness = 
+ record {
+   description: text;
+   events: vec Event;
+   id: nat;
+   inventory: vec InventoryItem;
+   name: text;
+   reviews: vec Review;
+ };
+type CustomerPortal = 
+ record {
+   createdAt: Time;
+   customer: principal;
+   feedback: vec Review;
+   id: nat;
+   loyaltyPoints: nat;
+   orders: vec Order;
+ };
+type CustomerLoyalty = 
+ record {
+   customerId: principal;
+   id: nat;
+   points: nat;
+   tier: text;
+   transactionHistory: text;
+ };
+type CalendarIntegration = 
+ record {
+   accessToken: text;
+   id: nat;
+   lastSync: Time;
+   refreshToken: text;
+   "service": text;
+   user: principal;
+ };
+type ButtonCustomization = 
+ record {
+   configs: vec ButtonConfig;
+   lastUpdated: Time;
+   user: principal;
+ };
+type ButtonConfig = 
+ record {
+   action: text;
+   id: text;
+   position: nat;
+   style: text;
+   visible: bool;
+ };
+type BoundingBox = 
+ record {
+   height: nat;
+   width: nat;
+   x: nat;
+   y: nat;
+ };
+type ApprovalStatus = 
+ variant {
+   approved;
+   pending;
+   rejected;
+ };
+type AnalyticsData = 
+ record {
+   id: nat;
+   metric: text;
+   timestamp: Time;
+   value: nat;
+ };
+type AccountingIntegration = 
+ record {
+   config: text;
+   connectionStatus: text;
+   id: nat;
+   lastSync: Time;
+   software: text;
+   user: principal;
+ };
+type AIAnalysisResult = 
+ record {
+   detectedLanguage: text;
+   errorMessage: opt text;
+   estimatedWeight: opt nat;
+   extractedText: text;
+   success: bool;
+ };
+service : {
+  addAccountingIntegration: (software: text, config: text) -> (nat);
+  addCalendarIntegration: ("service": text, accessToken: text, refreshToken:
+   text) -> ();
+  addCustomerLoyalty: (customerId: principal, points: nat, tier: text,
+   transactionHistory: text) -> (nat);
+  addDemoEvent: (businessId: nat, name: text, description: text, date: 
+   Time, location: text) -> ();
+  addDemoInventory: (businessId: nat, name: text, description: text,
+   quantity: nat, barcode: opt text, imagePath: opt text) -> ();
+  addDemoReview: (businessId: nat, rating: nat, "text": text) -> ();
+  addDiscountRule: (name: text, description: text, discountType: text, value:
+   nat, validFrom: Time, validTo: Time, usageLimit: nat) -> (nat);
+  addEmployee: (name: text, role: text, contact: text, permissions: text) ->
+   (nat);
+  addHelpTooltip: (id: text, content: text, context: text) -> ();
+  addItem: (name: text, description: text, quantity: nat, barcode: opt text,
+   imagePath: opt text) -> (nat);
+  addPaymentConfig: (method: text, config: text) -> (nat);
+  addTaxRate: (name: text, rate: nat, description: text) -> (nat);
+  analyzeProductImage: (itemId: nat, imagePath: text) -> ();
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  clockIn: (employeeId: nat) -> (nat);
+  clockOut: (id: nat) -> ();
+  createCustomerPortal: () -> (nat);
+  createDemoBusiness: (name: text, description: text) -> (nat);
+  createEvent: (name: text, description: text, date: Time, location: 
+   text) -> (nat);
+  createExportSchedule: (format: text, frequency: text) -> ();
+  createLoyaltyProgram: (name: text, description: text, pointRules: text,
+   rewardTiers: text) -> (nat);
+  createReportingTemplate: (name: text, "type": text, layout: text, fields:
+   text) -> (nat);
+  deleteItem: (id: nat) -> ();
+  detectLanguage: (contentId: nat, contentType: text, "text": text) -> ();
+  detectMultipleItems: (itemId: nat, imagePath: text) -> ();
+  detectOriginLanguage: (language: text) -> ();
+  dropFileReference: (path: text) -> ();
+  generateInviteCode: () -> (text);
+  getAIAnalysisResult: (itemId: nat) -> (opt AIAnalysisResult) query;
+  getAccountingIntegrations: () -> (vec AccountingIntegration) query;
+  getAllCustomerLoyalty: () -> (vec CustomerLoyalty) query;
+  getAllDemoBusinesses: () -> (vec DemoBusiness) query;
+  getAllDiscountRules: () -> (vec DiscountRule) query;
+  getAllEmployees: () -> (vec EmployeeProfile) query;
+  getAllEvents: () -> (vec Event) query;
+  getAllFeedback: () -> (vec Feedback) query;
+  getAllHelpTooltips: () -> (vec HelpTooltip) query;
+  getAllItems: () -> (vec InventoryItem) query;
+  getAllLanguageDetectionResults: () -> (vec LanguageDetectionResult) query;
+  getAllLoyaltyPrograms: () -> (vec LoyaltyProgram) query;
+  getAllPaymentConfigs: () -> (vec PaymentConfig) query;
+  getAllRSVPs: () -> (vec RSVP__1) query;
+  getAllShifts: () -> (vec ShiftSchedule) query;
+  getAllTaxRates: () -> (vec TaxRate) query;
+  getAllTimeEntries: () -> (vec TimeTracking) query;
+  getAllTransactions: () -> (vec POSTransaction) query;
+  getAllTranslationCache: () -> (vec TranslationCache) query;
+  getAnalyticsData: () -> (vec AnalyticsData) query;
+  getBusinessReviews: (businessId: nat) -> (vec Review) query;
+  getButtonCustomization: () -> (opt ButtonCustomization) query;
+  getCalendarIntegrations: () -> (vec CalendarIntegration) query;
+  getCallerUserProfile: () -> (opt UserProfile) query;
+  getCallerUserRole: () -> (UserRole) query;
+  getChannelMessages: (channel: text) -> (vec TeamMessage) query;
+  getCustomerLoyalty: (id: nat) -> (opt CustomerLoyalty) query;
+  getCustomerPortal: () -> (opt CustomerPortal) query;
+  getDefaultButtonConfigs: () -> (vec ButtonConfig) query;
+  getDefaultFloatingHomeButtonConfig: () -> (FloatingHomeButtonConfig) query;
+  getDemoBusiness: (id: nat) -> (opt DemoBusiness) query;
+  getDimensions: (itemId: nat) -> (opt Dimensions) query;
+  getDiscountRule: (id: nat) -> (opt DiscountRule) query;
+  getEmployee: (id: nat) -> (opt EmployeeProfile) query;
+  getEvent: (id: nat) -> (opt Event) query;
+  getEventRSVPs: (eventId: nat) -> (vec RSVP) query;
+  getExportSchedules: () -> (vec ExportSchedule) query;
+  getFileReference: (path: text) -> (FileReference) query;
+  getFloatingHomeButtonConfig: () -> (opt FloatingHomeButtonConfig) query;
+  getHelpTooltip: (id: text) -> (opt HelpTooltip) query;
+  getInviteCodes: () -> (vec InviteCode) query;
+  getItem: (id: nat) -> (opt InventoryItem) query;
+  getLanguageDetectionResults: (contentId: nat, contentType: text) ->
+   (opt LanguageDetectionResult) query;
+  getLanguagePreference: () -> (text) query;
+  getLoyaltyProgram: (id: nat) -> (opt LoyaltyProgram) query;
+  getMissingItems: () -> (vec MissingItem) query;
+  getMultiItemDetectionResult: (itemId: nat) ->
+   (opt MultiItemDetectionResult) query;
+  getNotifications: () -> (vec Notification) query;
+  getOnboardingChecklist: () -> (opt OnboardingChecklist) query;
+  getOriginLanguage: () -> (text) query;
+  getPaymentConfig: (id: nat) -> (opt PaymentConfig) query;
+  getReportingTemplates: () -> (vec ReportingTemplate) query;
+  getSalesData: () -> (vec SalesData) query;
+  getSearchHistory: () -> (vec SearchHistory) query;
+  getShift: (id: nat) -> (opt ShiftSchedule) query;
+  getTaxRate: (id: nat) -> (opt TaxRate) query;
+  getTimeEntry: (id: nat) -> (opt TimeTracking) query;
+  getTransaction: (id: nat) -> (opt POSTransaction) query;
+  getTranslationCache: (contentId: nat, contentType: text, targetLanguage:
+   text) -> (opt TranslationCache) query;
+  getTutorialProgress: () -> (opt TutorialProgress) query;
+  getUserProfile: (user: principal) -> (opt UserProfile) query;
+  initializeAccessControl: () -> ();
+  isCallerAdmin: () -> (bool) query;
+  isCallerApproved: () -> (bool) query;
+  isDemoModeActive: () -> (bool) query;
+  listApprovals: () -> (vec UserApprovalInfo) query;
+  listFileReferences: () -> (vec FileReference) query;
+  markNotificationAsRead: (id: nat) -> ();
+  processTransaction: (items: vec POSItem, totalAmount: nat, paymentMethod:
+   text) -> (nat);
+  recordAnalytics: (metric: text, value: nat) -> ();
+  recordSale: (itemId: nat, quantity: nat, price: nat) -> ();
+  registerFileReference: (path: text, hash: text) -> ();
+  reportMissingItem: (name: text) -> ();
+  requestApproval: () -> ();
+  resetButtonCustomization: () -> ();
+  resetFloatingHomeButtonConfig: () -> ();
+  rsvpToEvent: (eventId: nat, attending: bool) -> ();
+  saveButtonCustomization: (configs: vec ButtonConfig) -> ();
+  saveCallerUserProfile: (profile: UserProfile) -> ();
+  saveDimensions: (itemId: nat, length: nat, width: nat, height: nat, unit:
+   text) -> ();
+  saveFloatingHomeButtonConfig: (position: text, mode: text, visible:
+   bool) -> ();
+  saveSearchHistory: (searchQuery: text, category: text) -> ();
+  scheduleShift: (employeeId: nat, startTime: Time, endTime: Time,
+   breakDuration: nat, role: text) -> (nat);
+  sendMessage: (channel: text, content: text) -> ();
+  sendNotification: (message: text, "type": text) -> ();
+  setApproval: (user: principal, status: ApprovalStatus) -> ();
+  setLanguagePreference: (language: text) -> ();
+  submitFeedback: (category: text, "text": text) -> ();
+  submitRSVP: (name: text, attending: bool, inviteCode: text) -> ();
+  submitReview: (businessId: nat, rating: nat, "text": text) -> ();
+  toggleDemoMode: () -> (bool);
+  transform: (input: TransformationInput) -> (TransformationOutput) query;
+  translateContent: (contentId: nat, contentType: text, originalText: 
+   text, sourceLanguage: text, targetLanguage: text) -> (text);
+  updateCalendarIntegration: (id: nat, accessToken: text, refreshToken:
+   text) -> ();
+  updateItem: (id: nat, name: text, description: text, quantity: nat,
+   barcode: opt text, imagePath: opt text) -> ();
+  updateOnboardingChecklist: (profileSetup: bool, firstInventory: bool,
+   demoMarket: bool, posSystem: bool, analyticsDashboard: bool,
+   employeeProfile: bool, loyaltyProgram: bool, arMeasurement: bool,
+   feedback: bool, customerPortal: bool) -> ();
+  updateTutorialProgress: (step: nat, completed: bool) -> ();
+}

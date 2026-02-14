@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" class="dark" style="color-scheme: dark;">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👆🏽</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <meta name="description" content="Tally👆🏽 - Comprehensive business management platform with AI-powered inventory tracking" />
+    <meta name="theme-color" content="#0d0d0d" />
+    
+    <!-- PWA Meta Tags -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Tally" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    
+    <!-- Apple Touch Icons -->
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/icon-152.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/icon-192.png" />
+    
+    <title>Tally👆🏽 - Business Management Platform</title>
+    
+    <!-- Force dark theme instantly before React loads -->
+    <script>
+      (function() {
+        // Force dark theme immediately
+        document.documentElement.classList.add('dark');
+        document.documentElement.style.colorScheme = 'dark';
+        
+        // Set dark background on body before it renders
+        const style = document.createElement('style');
+        style.textContent = `
+          html, body {
+            background-color: #0d0d0d !important;
+            color: #f9fafb !important;
+          }
+          #root {
+            background-color: #0d0d0d !important;
+          }
+        `;
+        document.head.appendChild(style);
+      })();
+    </script>
+    
+    <style>
+      /* Instant dark theme styles before CSS loads */
+      html, body {
+        background-color: #0d0d0d !important;
+        color: #f9fafb !important;
+        margin: 0;
+        padding: 0;
+      }
+      #root {
+        background-color: #0d0d0d !important;
+        min-height: 100vh;
+      }
+    </style>
+  </head>
+  <body style="background-color: #0d0d0d !important; color: #f9fafb !important;">
+    <div id="root" style="background-color: #0d0d0d !important;"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
